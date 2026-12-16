@@ -347,13 +347,20 @@ a { color: inherit; }
 .source-line__dot { color: var(--ink-4); }
 .source-line time { font-variant-numeric: tabular-nums; }
 .source-line__byline { color: var(--ink-3); }
-.source-line .source-link { margin-left: 2px; }
+.source-line .source-link { margin-left: 4px; }
 .source-link {
-  color: var(--accent); font-weight: 800; text-decoration: underline; text-underline-offset: 3px;
-  text-decoration-thickness: 1.5px; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
-  white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 2px 9px; border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: color-mix(in srgb, var(--accent) 9%, var(--card));
+  color: var(--accent); font-size: .79rem; font-weight: 800;
+  text-decoration: none; white-space: nowrap;
+  transition: background .15s ease, border-color .15s ease;
 }
-.source-link:hover { text-decoration-color: var(--accent); }
+.source-link:hover {
+  background: color-mix(in srgb, var(--accent) 16%, var(--card));
+  border-color: var(--accent);
+}
 
 /* 기사 제어 줄(스피커 + 중심문장 형광펜) */
 .card-tools { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 0 0 16px; }
