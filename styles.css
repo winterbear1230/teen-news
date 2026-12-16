@@ -28,6 +28,7 @@
   --mark-mint: #b8f0dc;
   --mark-yellow-strong: #f7d34f;
   --mark-mint-strong: #8fe3c6;
+  --hl-main: #ffd95c;
   --vocab-bg: #f5f0e4;
   --trans-bg: #f2ede1;
   --toast-bg: #1c1a16;
@@ -67,6 +68,7 @@
   --mark-mint: #21544a;
   --mark-yellow-strong: #8a7429;
   --mark-mint-strong: #2b6c5e;
+  --hl-main: #8a7226;
   --vocab-bg: #2b2720;
   --trans-bg: #28241d;
   --toast-bg: #f1ece1;
@@ -126,11 +128,11 @@ a { color: inherit; }
 /* ───────── 머리글 ───────── */
 .masthead { max-width: 1120px; margin: 0 auto; padding: 26px 24px 20px; text-align: center; }
 .masthead__rule {
-  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px;
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 6px 22px;
   padding: 7px 2px; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink);
   font-size: 12.5px; letter-spacing: .08em; color: var(--ink-2);
 }
-.masthead__rule span:nth-child(2) { font-weight: 800; letter-spacing: .14em; color: var(--ink); }
+.masthead__rule #edition-no { font-weight: 800; letter-spacing: .14em; color: var(--ink); }
 .masthead__brand { padding: 20px 0 6px; }
 .masthead__english {
   display: flex; align-items: center; justify-content: center; gap: 14px;
@@ -169,7 +171,6 @@ a { color: inherit; }
   margin: 10px 0 0; font-family: var(--serif); font-weight: 700; color: var(--ink-2);
   font-size: clamp(.98rem, 1.6vw, 1.12rem); letter-spacing: .1em;
 }
-.masthead__sub { margin: 6px auto 0; max-width: 660px; color: var(--ink-3); font-size: .86rem; line-height: 1.65; }
 .masthead__meta {
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px;
   margin-top: 16px;
@@ -282,7 +283,6 @@ a { color: inherit; }
 .section__kicker { font-size: .72rem; font-weight: 800; letter-spacing: .18em; color: var(--accent); }
 .section__title { margin: 0; font-family: var(--serif); font-size: 1.55rem; font-weight: 900; letter-spacing: -.01em; }
 .section__count { margin-left: auto; font-size: .82rem; color: var(--ink-3); font-weight: 700; white-space: nowrap; }
-.section__note { margin: -6px 0 14px; font-size: .84rem; color: var(--ink-3); }
 
 .cards { display: grid; gap: 22px; }
 
@@ -301,6 +301,7 @@ a { color: inherit; }
 .card--news[data-cat="economy"] { border-top: 3px solid #2f6b3a; }
 .card--news[data-cat="tech"] { border-top: 3px solid #5b3fb5; }
 .card--news[data-cat="society"] { border-top: 3px solid #a6601f; }
+.card--news[data-cat="science"] { border-top: 3px solid #1c7a99; }
 .card--editorial { border-top: 3px solid var(--ink); }
 .card--en { border-top: 3px solid #2e6f8e; }
 
@@ -314,6 +315,7 @@ a { color: inherit; }
 .chip--economy { background: #dfefe0; color: #265a31; }
 .chip--tech { background: #e8e1f7; color: #4b32a0; }
 .chip--society { background: #f6e8d4; color: #8a4f14; }
+.chip--science { background: #d7eef5; color: #14556b; }
 .chip--editorial { background: var(--ink); color: var(--paper); }
 .chip--english { background: #dcebf3; color: #1f5570; }
 [data-theme="dark"] .chip--politics { background: #46261f; color: #f3a48f; }
@@ -321,6 +323,7 @@ a { color: inherit; }
 [data-theme="dark"] .chip--economy { background: #223a26; color: #a2d6aa; }
 [data-theme="dark"] .chip--tech { background: #322a52; color: #c3b2f5; }
 [data-theme="dark"] .chip--society { background: #402f1b; color: #e6bb87; }
+[data-theme="dark"] .chip--science { background: #1b3440; color: #93d4e8; }
 [data-theme="dark"] .chip--english { background: #1f3745; color: #a4cfe3; }
 .card__tag { font-weight: 700; color: var(--ink-3); letter-spacing: .02em; }
 .card__readtime { color: var(--ink-4); }
@@ -351,6 +354,25 @@ a { color: inherit; }
   white-space: nowrap;
 }
 .source-link:hover { text-decoration-color: var(--accent); }
+
+/* 기사 제어 줄(스피커 + 중심문장 형광펜) */
+.card-tools { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 0 0 16px; }
+.card-tools .speaker { flex: 1 1 320px; margin: 0; }
+.btn--mark {
+  border-color: color-mix(in srgb, #b58a1a 55%, var(--line)); color: #6d5208; background: var(--card);
+  font-size: .86rem; font-weight: 800;
+}
+.btn--mark:hover { border-color: #b58a1a; }
+.btn--mark[aria-pressed="true"] { background: var(--hl-main); border-color: #c79a1e; color: #3a2c00; }
+[data-theme="dark"] .btn--mark { color: #f0d774; }
+[data-theme="dark"] .btn--mark[aria-pressed="true"] { background: var(--hl-main); border-color: #9c822c; color: #fff6cf; }
+
+mark.main-hl {
+  margin: 0; padding: 0 2px; border-radius: 3px; color: inherit; background: var(--hl-main);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  animation: main-hl-in .28s ease;
+}
+@keyframes main-hl-in { from { background: transparent; } to { background: var(--hl-main); } }
 
 /* 스피커 버튼 */
 .speaker {
@@ -487,9 +509,20 @@ a { color: inherit; }
   padding: 11px 13px; border-radius: 12px; background: var(--vocab-bg); border: 1px solid var(--line-2);
   transition: box-shadow .2s ease, border-color .2s ease, background-color .2s ease;
 }
-.vocab-card__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 3px; }
-.vocab-card__word { font-family: Georgia, "Times New Roman", serif; font-size: 1.02rem; font-weight: 700; color: var(--ink); }
+.vocab-card__top { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
+.vocab-card__word { flex: 1 1 auto; min-width: 0; font-family: Georgia, "Times New Roman", serif; font-size: 1.02rem; font-weight: 700; color: var(--ink); }
 .vocab-card__pos { font-size: .7rem; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.vocab-card__speak {
+  flex: none; display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0;
+  border-radius: 50%; border: 1px solid color-mix(in srgb, #2e6f8e 45%, var(--line));
+  background: var(--card); color: #1f5570; font-size: .88rem; line-height: 1;
+  transition: background-color .15s ease, border-color .15s ease, transform .1s ease;
+}
+.vocab-card__speak:hover { background: #2e6f8e; border-color: #2e6f8e; color: #fff; }
+.vocab-card__speak:active { transform: translateY(1px); }
+.vocab-card__speak[disabled] { opacity: .4; cursor: not-allowed; }
+[data-theme="dark"] .vocab-card__speak { color: #a4cfe3; }
+[data-theme="dark"] .vocab-card__speak:hover { color: #fff; }
 .vocab-card__meaning { margin: 0; font-size: .9rem; font-weight: 700; color: var(--ink); }
 .vocab-card__note { margin: 2px 0 0; font-size: .78rem; line-height: 1.55; color: var(--ink-3); }
 .vocab-card.is-active { border-color: var(--ink-2); box-shadow: 0 0 0 2px var(--line); background: var(--card); }
@@ -537,14 +570,13 @@ a { color: inherit; }
   .hero__link { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .hero__list { gap: 5px; }
   .masthead { padding: 12px 14px 10px; }
-  .masthead__rule { font-size: 10.5px; justify-content: center; gap: 4px 10px; padding: 5px 2px; }
+  .masthead__rule { font-size: 10.5px; justify-content: center; gap: 4px 12px; padding: 5px 2px; }
   .masthead__brand { padding: 12px 0 2px; }
   .masthead__english { margin-bottom: 4px; gap: 8px; font-size: .64rem; letter-spacing: .32em; text-indent: .32em; }
   .masthead__title { font-size: clamp(2.25rem, 11.8vw, 3rem); letter-spacing: .03em; }
   .nameplate__seal { width: 1.42rem; height: 1.42rem; font-size: .8rem; margin-left: .24rem; margin-top: .16rem; border-radius: 4px; }
   .masthead__ornament { margin-top: 7px; max-width: 280px; }
   .masthead__slogan { margin-top: 7px; font-size: .82rem; letter-spacing: .05em; }
-  .masthead__sub { display: none; }
   .masthead__meta { margin-top: 9px; gap: 6px; }
   .issue-pick__label { display: none; }
   .issue-pick select { padding: 6px 30px 6px 11px; font-size: .82rem; }
@@ -594,10 +626,11 @@ a { color: inherit; }
   .nowbar__eq i { animation: none; }
   .vocab-card.is-flash { animation: none; }
   .toast, .card, .btn, .hl { transition: none; }
+  mark.main-hl { animation: none; }
 }
 
 @media print {
-  .toolbar, .masthead__meta, .speaker, .footer, .toast, .en-tools, #speech-fallback { display: none !important; }
+  .toolbar, .masthead__meta, .card-tools, .speaker, .footer, .toast, .en-tools, #speech-fallback { display: none !important; }
   body { background: #fff; }
   .card { box-shadow: none; break-inside: avoid; }
 }

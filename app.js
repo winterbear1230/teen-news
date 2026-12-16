@@ -37,6 +37,7 @@
     theme: 'light',
     articles: new Map(), // id → 발화용 기사 정보 + 카드 엘리먼트
     vocab: new Map(), // vocabId → 어휘 정보
+    mainSentences: new Map(), // 기사·사설 id → 중심문장 문자열 배열
     toastTimer: null,
   };
 
@@ -327,6 +328,20 @@
     });
   }
 
+  function speakWord(word) {
+    if (!Speech.supported) { toast('이 브라우저에서는 발음 듣기를 지원하지 않습니다.'); return; }
+    if (Speech.state !== 'idle') stopSpeech(false);
+    try {
+      synth.cancel();
+      const u = new window.SpeechSynthesisUtterance(word);
+      u.lang = 'en-US';
+      u.rate = 0.85;
+      const voice = pickVoice('en-US');
+      if (voice) u.voice = voice;
+      synth.speak(u);
+    } catch (e) { toast('발음 듣기를 시작하지 못했습니다.'); }
+  }
+
   function handleSpeechButton(action, id) {
     const def = state.articles.get(id);
     if (!Speech.supported) { toast('이 브라우저에서는 음성 듣기를 지원하지 않습니다.'); return; }
@@ -409,6 +424,74 @@
     }
   }
 
+  /* ───────── 중심문장 형광펜 ───────── */
+  function clearMainHighlights(card) {
+    $$('mark.main-hl', card).forEach((m) => {
+      const parent = m.parentNode;
+      if (!parent) return;
+      while (m.firstChild) parent.insertBefore(m.firstChild, m);
+      parent.removeChild(m);
+      parent.normalize();
+    });
+  }
+
+  function collectHighlightableTextNodes(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (p && p.closest('mark.main-hl')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    const out = [];
+    while (walker.nextNode()) out.push(walker.currentNode);
+    return out;
+  }
+
+  function applyMainHighlights(card, sentences) {
+    const scope = card.querySelector('.card__body') || card.querySelector('.ed-paras');
+    if (!scope || !Array.isArray(sentences)) return 0;
+    let applied = 0;
+    sentences.forEach((sentence) => {
+      const target = String(sentence || '');
+      if (!target) return;
+      const nodes = collectHighlightableTextNodes(scope);
+      for (const node of nodes) {
+        const idx = node.nodeValue.indexOf(target);
+        if (idx === -1) continue;
+        const range = document.createRange();
+        range.setStart(node, idx);
+        range.setEnd(node, idx + target.length);
+        const mark = document.createElement('mark');
+        mark.className = 'main-hl';
+        try {
+          range.surroundContents(mark);
+          applied += 1;
+        } catch (e) { /* 문장이 여러 노드에 걸친 경우는 건너뛴다 */ }
+        break;
+      }
+    });
+    return applied;
+  }
+
+  function toggleMainHighlight(btn) {
+    const card = btn.closest('.card');
+    if (!card) return;
+    const on = btn.getAttribute('aria-pressed') === 'true';
+    clearMainHighlights(card);
+    if (on) {
+      btn.setAttribute('aria-pressed', 'false');
+      toast('중심문장 형광펜을 지웠어요.');
+      return;
+    }
+    const sentences = state.mainSentences.get(btn.dataset.mainHl) || [];
+    const count = applyMainHighlights(card, sentences);
+    btn.setAttribute('aria-pressed', String(count > 0));
+    if (count) toast(`중심문장 ${count}곳에 형광펜을 칠했어요.`);
+    else toast('표시할 중심문장을 찾지 못했어요.');
+  }
+
   function toggleTranslation(btn) {
     const id = btn.dataset.toggleTranslation;
     const panel = document.getElementById(`trans-${id}`);
@@ -454,6 +537,14 @@
     return Math.max(1, Math.round(words / 170));
   }
 
+  function toolsHTML(id, langLabel) {
+    return `
+      <div class="card-tools">
+        ${speakerHTML(id, langLabel)}
+        <button type="button" class="btn btn--mark" data-main-hl="${esc(id)}" aria-pressed="false" title="이 기사의 중심문장에 형광펜을 칠하거나 지웁니다">🖍️ 중심문장</button>
+      </div>`;
+  }
+
   function newsCardHTML(n) {
     const readMin = readMinutesKo([n.summary, ...n.body].join(' '));
     const keyPoints = (n.keyPoints || []).map((k) => `<li>${esc(k)}</li>`).join('');
@@ -474,7 +565,7 @@
           <h3 class="card__title" id="title-${esc(n.id)}">${esc(n.title)}</h3>
           ${sourceLineHTML(n)}
         </header>
-        ${speakerHTML(n.id, '한국어')}
+        ${toolsHTML(n.id, '한국어')}
         <p class="card__lead">${esc(n.summary)}</p>
         ${keyPoints ? `<div class="keypoints"><h4 class="keypoints__title">3줄 핵심</h4><ul>${keyPoints}</ul></div>` : ''}
         <div class="card__body">${body}</div>
@@ -509,7 +600,7 @@
           <h3 class="card__title" id="title-${esc(ed.id)}">${esc(ed.title)}</h3>
           ${sourceLineHTML(ed)}
         </header>
-        ${speakerHTML(ed.id, '한국어')}
+        ${toolsHTML(ed.id, '한국어')}
         <p class="ed-summary">${esc(ed.summary)}</p>
         <div class="ed-paras">${paras}</div>
         ${claims ? `<section class="ed-claims" aria-label="사설의 핵심 주장"><h4 class="ed-claims__title">📌 사설이 주장하는 것</h4><ol>${claims}</ol></section>` : ''}
@@ -536,11 +627,13 @@
     const readMin = readMinutesEn(e.paragraphs || []);
     const paras = (e.paragraphs || []).map((p) => `<p>${highlightText(p, matcher)}</p>`).join('');
     const trans = (e.translation || []).map((p) => `<p>${esc(p)}</p>`).join('');
+    const dis = Speech.supported ? '' : ' disabled';
     const vocabCards = (e.vocab || []).map((v) => `
       <li class="vocab-card" data-vocab-card="${esc(v.id)}" id="vocab-${esc(v.id)}">
         <div class="vocab-card__top">
           <strong class="vocab-card__word">${esc(v.word)}</strong>
           <span class="vocab-card__pos">${esc(v.pos)}</span>
+          <button type="button" class="vocab-card__speak" data-speak-word="${esc(v.word)}" aria-label="${esc(v.word)} 발음 듣기" title="발음 듣기"${dis}>🔊</button>
         </div>
         <p class="vocab-card__meaning">${esc(v.meaning)}</p>
         ${v.note ? `<p class="vocab-card__note">${esc(v.note)}</p>` : ''}
@@ -639,25 +732,20 @@
   }
 
   function updateStatus() {
-    if (!state.issue) return;
-    const issue = state.issue;
-    const n = issue.news.length;
-    const e = issue.english.length;
-    if (state.tab === 'all') {
-      els.status.textContent = `${formatDateKo(issue.issue.date)} · 제${issue.issue.edition}호 — 주요뉴스 ${n}편 · 사설 1편 · 영자타임즈 ${e}편. 모든 기사에 언론사·발행일·원문 링크가 있습니다.`;
-    } else if (state.tab === 'news') {
-      els.status.textContent = `주요뉴스 ${n}편 — 카드마다 🔊 듣기 / ⏸ 일시정지 / ⏹ 정지 버튼이 있습니다.`;
-    } else if (state.tab === 'editorial') {
-      els.status.textContent = '오늘의 사설 1편 — 핵심 주장·근거·생각할 쟁점과 🔊 듣기를 제공합니다.';
-    } else {
-      els.status.textContent = `영자타임즈 ${e}편 — 형광펜 어휘, 한국어 해석 보기, English 음성 듣기를 제공합니다.`;
-    }
+    // 성공적으로 신문이 그려지면 상단 안내 줄은 숨긴다. (로딩·오류 안내에만 사용)
+    if (!els.status) return;
+    els.status.textContent = '';
+    els.status.hidden = true;
+    els.status.classList.remove('is-error');
   }
 
   function renderIssue() {
     const issue = state.issue;
     state.vocab.clear();
+    state.mainSentences.clear();
     (issue.english || []).forEach((e) => (e.vocab || []).forEach((v) => state.vocab.set(v.id, v)));
+    (issue.news || []).forEach((n) => state.mainSentences.set(n.id, n.mainSentences || []));
+    if (issue.editorial) state.mainSentences.set(issue.editorial.id, issue.editorial.mainSentences || []);
 
     const newsHTML = issue.news.map(newsCardHTML).join('');
     const editorialHTML = editorialCardHTML(issue.editorial);
@@ -679,7 +767,6 @@
           <h2 class="section__title" id="sec-editorial-title">오늘의 사설</h2>
           <span class="section__count">1편</span>
         </div>
-        <p class="section__note">신문사의 주장을 읽고, 그 주장을 받치는 근거와 반대 논리를 함께 따져 보세요.</p>
         <div class="cards">${editorialHTML}</div>
       </section>
       <section class="section" id="section-english" data-tab-section="english" aria-labelledby="sec-english-title">
@@ -688,7 +775,6 @@
           <h2 class="section__title" id="sec-english-title">영자 타임즈</h2>
           <span class="section__count">${issue.english.length}편</span>
         </div>
-        <p class="section__note">The Korea Times 기사로 영어 독해와 시사 어휘를 함께 익혀 보세요. 형광펜 단어를 누르면 단어장 카드가 강조됩니다.</p>
         <div class="cards">${englishHTML}</div>
       </section>
       ${briefsHTML(issue.briefs)}
@@ -820,6 +906,7 @@
 
   function showLoadError(err) {
     console.error('[teen-news] 불러오기 실패:', err);
+    els.status.hidden = false;
     els.status.textContent = '신문 데이터를 불러오지 못했어요. 인터넷 연결을 확인하거나 로컬 서버(예: python3 -m http.server)로 열어 주세요.';
     els.status.classList.add('is-error');
     els.content.innerHTML = `
@@ -880,6 +967,10 @@
     els.content.addEventListener('click', (e) => {
       const spBtn = e.target.closest('[data-speech]');
       if (spBtn) { handleSpeechButton(spBtn.dataset.speech, spBtn.dataset.article); return; }
+      const mainBtn = e.target.closest('[data-main-hl]');
+      if (mainBtn) { toggleMainHighlight(mainBtn); return; }
+      const wordBtn = e.target.closest('[data-speak-word]');
+      if (wordBtn) { speakWord(wordBtn.dataset.speakWord); return; }
       const toggle = e.target.closest('[data-toggle-translation]');
       if (toggle) { toggleTranslation(toggle); return; }
       const mark = e.target.closest('.hl');
