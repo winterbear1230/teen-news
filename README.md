@@ -212,6 +212,16 @@ git push origin main
 - 한글 제호 **아침의 시선** (Noto Serif KR 계열 명조 900, ‘시선’은 먹빛 주홍 강조), 영문 제호 **THE TEEN TIMES**, 붉은 낙관 **讀**, 슬로건 **“매일 아침 7시, 세상을 읽는 청소년의 시선”**, 상단 괘선에 **제1호 · 발행일(2026년 12월 16일 수요일)**을 함께 배치했습니다.
 - 호수를 바꾸면 제호 아래 날짜·호수 표기가 자동으로 바뀝니다.
 
+## 검증 기록 — 2026-12-17 제2호
+
+- `python3 scripts/validate_issue.py data/2026-12-17.json`: 스키마·필수 필드·id 중복 검사 통과(주요 뉴스 4편·사설 1편·영자 2편·한 줄 4건)
+- 주요 뉴스·사설의 `mainSentences` 10개 모두 해당 `body`·`summaryParas` 문단 안에 글자 그대로 포함되는지 코드로 확인
+- 영자 기사 `vocab` 20개(양쪽 10개씩)의 `forms`가 영어 본문에 실제로 등장하는지 확인, `paragraphs`와 `translation` 문단 수 일치
+- 기사·사설·참고 기사·한 줄 뉴스의 원문 링크 22개 모두 HTTP 200 응답
+- `data/latest.json`이 `data/2026-12-17.json`과 바이트 단위로 동일, `data/index.json`의 `latest`=`2026-12-17` 및 최신순 `issues` 배열 확인
+- 라이브(`https://winterbear1230.github.io/teen-news/`) 확인: 제2호 표시·섹션 탭 전체 7 / 주요뉴스 4 / 사설 1 / 영자타임즈 2, 주요뉴스 1번과 사설의 `🖍️ 중심문장` 클릭 시 `mark.main-hl` 2곳 표시(다시 클릭하면 해제), 영자 1번 `📖 한국어 해석 보기` 클릭 시 문단별 해석 6개 표시, 영자 기사 어휘 형광펜 20개 표시
+- 스크린샷: `/workspace/teen-news-verification/v3/live_2026-12-17.png`
+
 ## 검증 기록 (`/workspace/teen-news-verification/v2/report.json`)
 
 - 로컬 HTTP 서버에서 Chromium(Playwright)으로 검증: **46개 항목 모두 통과**, 콘솔 오류 0건, 페이지 오류 0건, 실패 요청 0건
