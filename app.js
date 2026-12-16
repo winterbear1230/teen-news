@@ -116,12 +116,40 @@
     if (!synth) return;
     try { Speech.voices = synth.getVoices() || []; } catch (e) { Speech.voices = []; }
   }
+
+  /* 이름에 들어 있는 품질 표시와 선호 음성으로 점수를 매겨 가장 자연스러운 음성을 고른다. */
+  const VOICE_NAME_BONUS = [
+    [/natural/i, 120], [/neural/i, 110], [/online/i, 60], [/premium|enhanced/i, 50],
+    [/google/i, 80], [/siri/i, 40],
+    [/sunhi|sun-hi/i, 90], [/yuna/i, 85], [/samantha/i, 90], [/daniel/i, 85],
+    [/aria|jenny|guy|alex|ava|allison/i, 40],
+    [/compact|espeak|festival|whisper/i, -70],
+  ];
+  function voiceScore(v, lang) {
+    const name = String(v.name || '');
+    const vl = String(v.lang || '').replace('_', '-').toLowerCase();
+    const target = String(lang || '').replace('_', '-').toLowerCase();
+    const base = target.split('-')[0];
+    let score = 0;
+    if (vl === target) score += 1000;
+    else if (vl.startsWith(base + '-')) score += 300;
+    else if (vl === base) score += 250;
+    else score -= 2000;
+    VOICE_NAME_BONUS.forEach(([re, bonus]) => { if (re.test(name)) score += bonus; });
+    return score;
+  }
   function pickVoice(lang) {
     refreshVoices();
+    if (!Speech.voices.length) return null;
+    let best = null;
+    let bestScore = -Infinity;
+    Speech.voices.forEach((v) => {
+      const s = voiceScore(v, lang);
+      if (s > bestScore) { bestScore = s; best = v; }
+    });
+    if (best && bestScore > 0) return best;
     const norm = (s) => String(s || '').replace('_', '-').toLowerCase();
-    const exact = Speech.voices.find((v) => norm(v.lang) === lang.toLowerCase());
-    if (exact) return exact;
-    const base = lang.split('-')[0].toLowerCase();
+    const base = String(lang || '').split('-')[0].toLowerCase();
     return Speech.voices.find((v) => norm(v.lang).startsWith(base)) || null;
   }
 
@@ -137,20 +165,35 @@
       .filter(Boolean);
   }
 
+  /* 문장 하나가 길이가 넘으면 쉼표·대시·띄어쓰기 지점에서 다시 나눈다. */
+  const BREAK_MARKS = [', ', '; ', ': ', ' — ', ' – ', ' - ', ',', ';', ':'];
+  function splitLongSentence(sentence, maxLen) {
+    if (sentence.length <= maxLen) return [sentence];
+    const parts = [];
+    let rest = sentence;
+    while (rest.length > maxLen) {
+      let cut = -1;
+      for (const mark of BREAK_MARKS) {
+        const idx = rest.lastIndexOf(mark, maxLen);
+        if (idx > maxLen * 0.35) { cut = idx + mark.length; break; }
+      }
+      if (cut < 0) cut = rest.lastIndexOf(' ', maxLen);
+      if (cut < maxLen * 0.3) cut = maxLen;
+      parts.push(rest.slice(0, cut).trim());
+      rest = rest.slice(cut).trim();
+    }
+    if (rest) parts.push(rest);
+    return parts.filter(Boolean);
+  }
+
+  /* 긴 문단도 문장 단위로 나누어 끊어 읽는다. (호흡·자연스러운 쉼을 위해 문장은 합치지 않는다) */
   function chunkText(text, maxLen) {
     const sentences = splitSentences(text);
-    const chunks = [];
-    let buf = '';
-    for (const s of sentences) {
-      if (buf && (buf.length + 1 + s.length) > maxLen) { chunks.push(buf); buf = s; }
-      else buf = buf ? `${buf} ${s}` : s;
-    }
-    if (buf) chunks.push(buf);
-    return chunks;
+    return sentences.flatMap((s) => splitLongSentence(s, maxLen)).filter(Boolean);
   }
 
   function buildSpeechItem(def) {
-    const maxLen = def.lang === 'en-US' ? 220 : 150;
+    const maxLen = def.lang === 'en-US' ? 220 : 120;
     const chunks = def.parts.flatMap((p) => chunkText(p, maxLen)).filter(Boolean);
     return { ...def, chunks };
   }
@@ -203,7 +246,11 @@
     u.onend = () => {
       if (run !== Speech.runId) return;
       Speech.chunkIndex += 1;
-      speakCurrentChunk(run);
+      // 문장 사이에 짧게 쉬어 자연스러운 호흡을 만든다.
+      const moreChunks = Speech.chunkIndex < item.chunks.length;
+      Speech.timer = setTimeout(() => {
+        if (run === Speech.runId) speakCurrentChunk(run);
+      }, moreChunks ? 140 : 0);
     };
     u.onerror = (ev) => {
       if (run !== Speech.runId) return;
@@ -1016,7 +1063,8 @@
   // 테스트/디버그용으로 읽기 전용 핸들 노출 (동작에는 영향 없음)
   window.__teenNews = {
     getState: () => ({ tab: state.tab, issueDate: state.issueDate, theme: state.theme }),
-    getSpeech: () => ({ supported: Speech.supported, state: Speech.state, rate: Speech.rate, itemIndex: Speech.itemIndex, chunkIndex: Speech.chunkIndex, queue: Speech.queue.map((q) => ({ id: q.id, lang: q.lang, title: q.title, chunks: q.chunks.length })) }),
+    getSpeech: () => ({ supported: Speech.supported, state: Speech.state, rate: Speech.rate, itemIndex: Speech.itemIndex, chunkIndex: Speech.chunkIndex, queue: Speech.queue.map((q) => ({ id: q.id, lang: q.lang, title: q.title, chunks: q.chunks.length, chunkTexts: q.chunks })) }),
+    getVoiceFor: (lang) => { const v = pickVoice(lang); return v ? { name: v.name, lang: v.lang } : null; },
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
