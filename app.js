@@ -614,8 +614,8 @@
         </header>
         ${toolsHTML(n.id, '한국어')}
         <p class="card__lead">${esc(n.summary)}</p>
-        ${keyPoints ? `<div class="keypoints"><h4 class="keypoints__title">3줄 핵심</h4><ul>${keyPoints}</ul></div>` : ''}
         <div class="card__body">${body}</div>
+        ${keyPoints ? `<div class="keypoints"><h4 class="keypoints__title">3줄 핵심</h4><ul>${keyPoints}</ul></div>` : ''}
         ${n.quote ? `<blockquote class="quote">“${esc(n.quote.text)}”<cite>— ${esc(n.quote.who)}</cite></blockquote>` : ''}
         ${background ? `<section class="box box--bg" aria-label="배경지식"><h4 class="box__title">📚 중·고등 눈높이 배경지식</h4><dl class="bg-list">${background}</dl></section>` : ''}
         ${discussion ? `<section class="box box--discuss" aria-label="논술 생각거리"><h4 class="box__title">✍️ 논술 생각거리</h4><ol>${discussion}</ol></section>` : ''}
