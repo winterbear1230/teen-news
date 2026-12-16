@@ -4,6 +4,7 @@
 
 - **배포 주소**: `https://winterbear1230.github.io/teen-news/` (저장소 `winterbear1230/teen-news`, GitHub Pages)
 - **운영 계정**: `@winterbear1230`
+- **2026-12-17 제2호**: 2040 탈석탄 로드맵, KAIST 초미세 메모리, 글항아리 ‘AI 가짜 번역가’ 사태, 11월 고용동향 + 한겨레 사설 + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-16 제1호**: 실제 언론사 기사 4편 + 사설 1편 + 영자 타임즈 2편 + 한 줄 뉴스 4건
 
 ## 폴더 구조
@@ -15,10 +16,12 @@ teen-news/
 ├── app.js                데이터 불러오기·렌더링·음성 낭독·형광펜·중심문장 토글·단어 발음·해석 토글
 ├── data/
 │   ├── index.json        호수 목록(날짜·라벨·파일 경로, latest)
-│   ├── latest.json       가장 최근 호(지금은 2026-12-16.json과 동일)
+│   ├── latest.json       가장 최근 호(지금은 2026-12-17.json과 동일)
+│   ├── 2026-12-17.json   제2호 전체 기사 데이터
 │   └── 2026-12-16.json   제1호 전체 기사 데이터
 ├── scripts/
-│   └── build_issue_2026-12-16.py    제1호 JSON 생성 스크립트(재현용)
+│   ├── build_issue_2026-12-16.py    제1호 JSON 생성 스크립트(재현용)
+│   └── validate_issue.py            호수 JSON 검증기(중심문장·어휘·스키마)
 ├── .nojekyll             GitHub Pages에서 `_`로 시작하는 파일도 그대로 제공
 ├── README.md
 ├── preview_desktop.png   검증 스크린샷(데스크톱 1440px)
@@ -121,6 +124,33 @@ teen-news/
 - 반응형: 데스크톱 1440px, 태블릿, 모바일 390px.
 - 화면 정리: 상단 괘선의 ‘아침 7시 신문 · 수능·논술 대비’, 제호 아래 긴 안내 문구, 툴바 아래 요약 안내 줄, 각 섹션 제목 아래 부연 설명을 넣지 않아 기사에 바로 집중할 수 있습니다.
 - 접근성: 건너뛰기 링크, 탭 `role=tablist/aria-selected` + 좌우 방향키, 버튼 `aria-pressed/aria-expanded`, 상태 `aria-live`.
+
+## 오늘의 내용 출처 (2026-12-17 제2호)
+
+| 구분 | 제목 | 언론사 | 발행 | 원문 |
+| --- | --- | --- | --- | --- |
+| 주요뉴스 1 | 2040년 탈석탄에도 석탄발전 최대9기 남긴다…4∼6기는 LNG 전환 | 연합뉴스 | 2026.12.16 14:00 | https://www.yna.co.kr/view/AKR20261216095700530 |
+| 참고 | ‘2040 탈석탄’ 간판은 그대로…1년 새 세 번 바뀐 폐지 일정 | 뉴시스 | 2026.12.16 | https://www.newsis.com/view/NISX20261216_0003911707 |
+| 참고 | ‘2040 탈석탄’ 유연하게 차근차근… LNG 대체·안보전원은 논란 | 한국일보 | 2026.12.16 | https://www.hankookilbo.com/news/article/A2026121614550004092 |
+| 참고 | 석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환 | 정책브리핑 | 2026.12.16 | https://www.korea.kr/news/policyNewsView.do?newsId=148978145 |
+| 주요뉴스 2 | 반도체 ‘결함’ 활용해 정보 4배 저장… 카이스트, 초미세 메모리 소자 개발 | 조선비즈 | 2026.12.16 18:09 | https://biz.chosun.com/science-chosun/science/2026/12/16/6D5AQQIO2NBIRJ4QZCVEE2L75Y/ |
+| 참고 | 반도체 ‘불량’의 역발상…미세한 틈으로 4배 정보 담는다 | KAIST | 2026.12.16 | https://kaist.ac.kr/news/html/news/?mng_no=71430&mode=V |
+| 참고 | Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory (논문) | Nature Nanotechnology | 2026.12.14 게재 승인 | https://doi.org/10.1038/s41565-026-02347-2 |
+| 주요뉴스 3 | 글항아리 이은혜 공동대표, 'AI 가짜 번역가' 논란에 사임 | 연합뉴스 | 2026.12.16 14:00 | https://www.yna.co.kr/view/AKR20261216112600005 |
+| 참고 | [단독] AI로 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 | 한겨레 | 2026.12.08 | https://www.hani.co.kr/arti/society/labor/1291141.html |
+| 참고 | 글항아리, ‘AI 번역 은폐’ 논란 확산…“신간 출고 중지”(종합) | 연합뉴스 | 2026.12.09 | https://www.yna.co.kr/view/AKR20261209049351005 |
+| 참고 | 유명 출판사가 내세운 번역가 ‘김주헌’ 가짜였다… AI로 번역 후 저자에도 안 알려 | 한국일보 | 2026.12.09 | https://www.hankookilbo.com/news/article/A2026120913540000513 |
+| 주요뉴스 4 | 취업자 5개월 만에 최소폭 증가…청년 고용률 2020년 이후 최저(종합) | 연합뉴스 | 2026.12.16 08:44 | https://www.yna.co.kr/view/AKR20261216020752002 |
+| 참고 | 취업자 증가폭 9만명대로 축소…청년 고용률 31개월 연속 하락(종합) | 아시아경제 | 2026.12.16 | https://view.asiae.co.kr/article/2026121609040638432 |
+| 참고 | 청년 고용률 43.2%… 정부, 새 일자리 공모 | 디지털타임스 | 2026.12.16 | https://www.dt.co.kr/article/12100865 |
+| 참고 | ‘26.11월 취업자수는 9.4만명 증가…청년 쉬었음 10개월 연속 감소 | 고용노동부 | 2026.12.16 | https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20426 |
+| 사설 | [사설] 경기 개선에도 일자리는 냉골, 정책 대응 강화해야 | 한겨레 | 2026.12.16 18:27 | https://www.hani.co.kr/arti/opinion/editorial/1292335.html |
+| 영자 1 | Why struggle still matters in an age of AI-driven convenience | The Korea Times | 2026.12.16 12:20 KST | https://www.koreatimes.co.kr/opinion/20261216/why-struggle-still-matters-in-an-age-of-ai-driven-convenience |
+| 영자 2 | Lee, Trump to hold 4th bilateral summit at Mar-a-Lago Friday | The Korea Times | 2026.12.16 09:47 KST | https://www.koreatimes.co.kr/foreignaffairs/20261216/lee-trump-to-hold-bilateral-summit-friday |
+| 한 줄 1 | 미중 정상, 반도체 분야 협력 합의…“중국에 더 많은 반도체 수출 용의” | 연합뉴스 | 2026-12-16 | https://www.yna.co.kr/view/AKR20261216104552083 |
+| 한 줄 2 | 겨울에도 고온다습…경남 곶감 40％ 피해·피해액 201억원 추산 | 연합뉴스 | 2026-12-16 | https://www.yna.co.kr/view/AKR20261216093500052 |
+| 한 줄 3 | 코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락 | 연합뉴스 | 2026-12-16 | https://www.yna.co.kr/view/AKR20261216139551008 |
+| 한 줄 4 | 인제산지 등 강원 6곳 대설주의보 | 연합뉴스 | 2026-12-16 | https://www.yna.co.kr/view/AKR20261216174600527 |
 
 ## 오늘의 내용 출처 (2026-12-16 제1호)
 
