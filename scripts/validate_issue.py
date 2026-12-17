@@ -9,6 +9,7 @@
   4) 필수 필드·URL·id 중복 여부
 """
 import json
+import os
 import re
 import sys
 
@@ -45,10 +46,22 @@ def main(path):
                 "slogan", "tagline", "publishedAt", "updatedAt", "note"):
         if not issue.get(key):
             fail(f"issue.{key} 누락", errors)
-    if issue.get("edition") != 2:
-        fail(f"issue.edition이 2가 아님: {issue.get('edition')}", errors)
-    if issue.get("date") != "2026-12-17":
-        fail(f"issue.date 불일치: {issue.get('date')}", errors)
+    if not isinstance(issue.get("edition"), int) or issue.get("edition") < 1:
+        fail(f"issue.edition이 올바른 호수가 아님: {issue.get('edition')}", errors)
+    stem = os.path.splitext(os.path.basename(path))[0]
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", stem) and issue.get("date") != stem:
+        fail(f"issue.date가 파일명과 불일치: {issue.get('date')} vs {stem}", errors)
+    if issue.get("id") != issue.get("date"):
+        fail(f"issue.id와 date 불일치: {issue.get('id')} vs {issue.get('date')}", errors)
+    index_path = os.path.join(os.path.dirname(os.path.abspath(path)), "index.json")
+    if os.path.exists(index_path):
+        with open(index_path, encoding="utf-8") as f:
+            idx = json.load(f)
+        entry = next((x for x in idx.get("issues", []) if x.get("date") == issue.get("date")), None)
+        if not entry:
+            fail(f"index.json issues에 {issue.get('date')} 호가 없음", errors)
+        elif f"제{issue.get('edition')}호" not in entry.get("label", ""):
+            fail(f"index.json label의 호수 불일치: {entry.get('label')}", errors)
 
     news = data["news"]
     if len(news) != 4:

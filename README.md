@@ -4,6 +4,7 @@
 
 - **배포 주소**: `https://winterbear1230.github.io/teen-news/` (저장소 `winterbear1230/teen-news`, GitHub Pages)
 - **운영 계정**: `@winterbear1230`
+- **2026-12-18 제3호**: AI 해킹 4대 은행 개인정보 유출, 태화강 연어 회귀 0마리, 통합 대한항공 출범, 수능 스마트기기 부정 10년 제재 + 한겨레 사설(원전 공론화) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-17 제2호**: 2040 탈석탄 로드맵, KAIST 초미세 메모리, 글항아리 ‘AI 가짜 번역가’ 사태, 11월 고용동향 + 한겨레 사설 + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-16 제1호**: 실제 언론사 기사 4편 + 사설 1편 + 영자 타임즈 2편 + 한 줄 뉴스 4건
 
@@ -16,7 +17,8 @@ teen-news/
 ├── app.js                데이터 불러오기·렌더링·음성 낭독·형광펜·중심문장 토글·단어 발음·해석 토글
 ├── data/
 │   ├── index.json        호수 목록(날짜·라벨·파일 경로, latest)
-│   ├── latest.json       가장 최근 호(지금은 2026-12-17.json과 동일)
+│   ├── latest.json       가장 최근 호(지금은 2026-12-18.json과 동일)
+│   ├── 2026-12-18.json   제3호 전체 기사 데이터
 │   ├── 2026-12-17.json   제2호 전체 기사 데이터
 │   └── 2026-12-16.json   제1호 전체 기사 데이터
 ├── scripts/
@@ -39,8 +41,9 @@ teen-news/
 ```json
 {
   "name": "아침의 시선 — THE TEEN TIMES",
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "issues": [
+    { "date": "2026-12-18", "label": "2026년 12월 18일 (금) · 제3호", "file": "data/2026-12-18.json" },
     { "date": "2026-12-17", "label": "2026년 12월 17일 (목) · 제2호", "file": "data/2026-12-17.json" },
     { "date": "2026-12-16", "label": "2026년 12월 16일 (수) · 제1호", "file": "data/2026-12-16.json" }
   ]
@@ -124,6 +127,35 @@ teen-news/
 - 반응형: 데스크톱 1440px, 태블릿, 모바일 390px.
 - 화면 정리: 상단 괘선의 ‘아침 7시 신문 · 수능·논술 대비’, 제호 아래 긴 안내 문구, 툴바 아래 요약 안내 줄, 각 섹션 제목 아래 부연 설명을 넣지 않아 기사에 바로 집중할 수 있습니다.
 - 접근성: 건너뛰기 링크, 탭 `role=tablist/aria-selected` + 좌우 방향키, 버튼 `aria-pressed/aria-expanded`, 상태 `aria-live`.
+
+## 오늘의 내용 출처 (2026-12-18 제3호)
+
+| 구분 | 제목 | 언론사 | 발행 | 원문 |
+| --- | --- | --- | --- | --- |
+| 주요뉴스 1 | 4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합) | 연합뉴스 | 2026.12.17 17:13 | https://www.yna.co.kr/view/AKR20261217145451002 |
+| 참고 | 우리은행장 "AI 악용 해킹, 2차 인증까지 우회…원점서 재점검" | 연합뉴스 | 2026.12.17 17:47 | https://www.yna.co.kr/view/AKR20261217172100002 |
+| 참고 | 우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보) | 연합뉴스 | 2026.12.17 14:13 | https://www.yna.co.kr/view/AKR20261217100152002 |
+| 참고 | 우리은행·SC제일은행도 해킹 피해…석달새 4대 시중은행 모두 뚫렸다 | 서울신문 | 2026.12.18 01:21 | https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218032006 |
+| 주요뉴스 2 | 해수온도 상승에 길 잃은 '연어'…태화강 회귀 급감 | 연합뉴스TV | 2026.12.18 05:31 | https://www.yonhapnewstv.co.kr/news/MYH20261218053111dLh |
+| 참고 | "대체 어디로" 자취 감춘 태화강 연어들…원인은 | SBS | 2026.11.24 12:35 | https://news.sbs.co.kr/news/endPage.do?news_id=N1008860756 |
+| 참고 | 돌아오지 않는 태화강 연어…기후위기 시대, 생태복원의 길 | 울산저널 | 2026.11.19 09:38 | https://www.usjournal.kr/news/newsview.php?ncode=1065573531635260 |
+| 참고 | 연어 회귀 급감···울릉 바다서 돌파구 모색 | 대구MBC | 2026.12.16 07:30 | https://dgmbc.com/NewsArticle/879001 |
+| 참고 | 이상기후 덮친 농어촌…침수·병해·어획 급감에 농어민 신음 | 연합뉴스 | 2026.12.16 06:00 | https://www.yna.co.kr/view/AKR20261215140200052 |
+| 주요뉴스 3 | "색동 날개를 접습니다"…아시아나, '통합 대한항공' 품으로 | SBS | 2026.12.17 20:31 | https://news.sbs.co.kr/news/endPage.do?cooper=SBSNEWSMAIN&news_id=N1008898460&plink=INTEREST |
+| 참고 | 아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대 | 연합뉴스 | 2026.12.17 06:01 | https://www.yna.co.kr/view/AKR20261216154000003 |
+| 참고 | 항공기 동체에 수많은 별이 하나로…통합 대한항공 새 출발(종합) | 연합뉴스 | 2026.12.17 12:10 | https://www.yna.co.kr/view/AKR20261217079601003 |
+| 참고 | ‘통합 대한항공’, 항공기 232대 갖춘 세계 14위 ‘메가 캐리어’ 첫발 | 동아일보 | 2026.12.17 06:00 | https://www.donga.com/news/Economy/article/all/20261217/135215115/2 |
+| 주요뉴스 4 | 수능 스마트기기 활용 부정행위 6명...10년 응시자격 박탈 | YTN | 2026.12.18 06:31 | https://www.ytn.co.kr/_ln/0103_202612180631092044 |
+| 참고 | '수능AI커닝' 6명, 10년간 응시자격 박탈…국내 대학입학도 금지(종합) | 연합뉴스 | 2026.12.17 11:31 | https://www.yna.co.kr/view/AKR20261217045651530 |
+| 참고 | "수능 커닝 한 번에 10년 날렸다"…2038년에야 대학 간다(종합) | 이데일리 | 2026.12.17 | https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02830646645679504 |
+| 참고 | AI 안경에 화장실서는 수능 문제 찰칵…6명 10년간 응시 못 한다 | 파이낸셜뉴스 | 2026.12.17 | https://www.fnnews.com/news/202612171002342560 |
+| 사설 | [사설] 의제·절차·결론 모두 아쉬운 원전 공론화 | 한겨레 | 2026.12.17 19:01 | https://www.hani.co.kr/arti/opinion/editorial/1292523.html |
+| 영자 1 | Korea to deploy 3,000 self-driving vehicles for nationwide trials in 2027 | The Korea Times | 2026.12.17 16:50 KST | https://www.koreatimes.co.kr/business/tech-science/20261217/korea-to-deploy-3000-self-driving-vehicles-for-nationwide-trials-in-2027 |
+| 영자 2 | Craft Trend Fair opens at Coex celebrating art of collecting | The Korea Times | 2026.12.17 14:31 KST | https://www.koreatimes.co.kr/lifestyle/trends/20261217/craft-trend-fair-opens-at-coex-celebrating-art-of-collecting |
+| 한 줄 1 | 201조원 미래기금 출범…여유자금 129조원 굴린다 | 연합뉴스 | 2026.12.17 12:00 | https://www.yna.co.kr/view/AKR20261217092700002 |
+| 한 줄 2 | 육아휴직자 28만명 역대 최다…아빠 비중 30% 첫 돌파 | 연합뉴스 | 2026.12.17 12:00 | https://www.yna.co.kr/view/AKR20261217085600002 |
+| 한 줄 3 | 고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합) | 연합뉴스 | 2026.12.18 03:15 | https://www.yna.co.kr/view/AKR20261218002151004 |
+| 한 줄 4 | 이란 "호르무즈서 유조선 폭발…'지능형 감시' 새 단계" | 연합뉴스TV | 2026.12.18 06:03 | https://www.yonhapnewstv.co.kr/news/AKR20261218060313ufv |
 
 ## 오늘의 내용 출처 (2026-12-17 제2호)
 
