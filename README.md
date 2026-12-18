@@ -4,6 +4,7 @@
 
 - **배포 주소**: `https://winterbear1230.github.io/teen-news/` (저장소 `winterbear1230/teen-news`, GitHub Pages)
 - **운영 계정**: `@winterbear1230`
+- **2026-12-19 제4호**: 앤트로픽 AI 생물학 가설 270개, 슈퍼 엘니뇨·한·페루 기상협력, 소비자물가 5년 만의 개편(AI 구독료·마라탕), 일본 안보 3문서·핵추진 잠수함 검토 + 한겨레 사설(판사회의·헌재) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-18 제3호**: AI 해킹 4대 은행 개인정보 유출, 태화강 연어 회귀 0마리, 통합 대한항공 출범, 수능 스마트기기 부정 10년 제재 + 한겨레 사설(원전 공론화) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-17 제2호**: 2040 탈석탄 로드맵, KAIST 초미세 메모리, 글항아리 ‘AI 가짜 번역가’ 사태, 11월 고용동향 + 한겨레 사설 + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-16 제1호**: 실제 언론사 기사 4편 + 사설 1편 + 영자 타임즈 2편 + 한 줄 뉴스 4건
@@ -17,7 +18,8 @@ teen-news/
 ├── app.js                데이터 불러오기·렌더링·음성 낭독·형광펜·중심문장 토글·단어 발음·해석 토글
 ├── data/
 │   ├── index.json        호수 목록(날짜·라벨·파일 경로, latest)
-│   ├── latest.json       가장 최근 호(지금은 2026-12-18.json과 동일)
+│   ├── latest.json       가장 최근 호(지금은 2026-12-19.json과 동일)
+│   ├── 2026-12-19.json   제4호 전체 기사 데이터
 │   ├── 2026-12-18.json   제3호 전체 기사 데이터
 │   ├── 2026-12-17.json   제2호 전체 기사 데이터
 │   └── 2026-12-16.json   제1호 전체 기사 데이터
@@ -127,6 +129,38 @@ teen-news/
 - 반응형: 데스크톱 1440px, 태블릿, 모바일 390px.
 - 화면 정리: 상단 괘선의 ‘아침 7시 신문 · 수능·논술 대비’, 제호 아래 긴 안내 문구, 툴바 아래 요약 안내 줄, 각 섹션 제목 아래 부연 설명을 넣지 않아 기사에 바로 집중할 수 있습니다.
 - 접근성: 건너뛰기 링크, 탭 `role=tablist/aria-selected` + 좌우 방향키, 버튼 `aria-pressed/aria-expanded`, 상태 `aria-live`.
+
+## 오늘의 내용 출처 (2026-12-19 제4호)
+
+| 구분 | 제목 | 언론사 | 발행 | 원문 |
+| --- | --- | --- | --- | --- |
+| 주요뉴스 1 | AI가 던진 생물학 가설 270개…앤트로픽, 검증에 1억 달러 지원 | 연합뉴스 | 2026.12.18 18:13 | https://www.yna.co.kr/view/AKR20261218159500017 |
+| 참고 | Introducing Claude Conjectures | Anthropic | 2026.12.17 | https://www.anthropic.com/conjectures |
+| 참고 | 상어의 뛰어난 후각 비밀, AI가 풀까…앤트로픽, 검증에 1340억원 지원 | 뉴시스 | 2026.12.18 | https://www.newsis.com/view/NISX20261218_0003914824 |
+| 참고 | Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them | Nature | 2026.12.17 | https://www.nature.com/articles/d41586-026-04156-y |
+| 참고 | 앤트로픽, 생물학 가설 270건에 최대 1억 달러 지원…자체 실험실 검증은 4건 | 위키트리 | 2026.12.18 22:31 | https://www.wikitree.co.kr/articles/1184534 |
+| 주요뉴스 2 | 한반도 데운 ‘슈퍼 엘니뇨’ 정점 향한다…한·페루, 기상·기후 협력 맞손 | 연합뉴스 | 2026.12.18 10:32 | https://www.yna.co.kr/view/AKR20261218055200530 |
+| 참고 | 엘니뇨 정점에 한-페루 손잡았다 | 기상청 | 2026.12.18 | https://www.weather.go.kr/kma/news/press_01.jsp?mode=view&num=1194786 |
+| 참고 | 한·페루 기상·기후 협력 강화...엘니뇨 공동 대응 | YTN | 2026.12.18 10:37 | https://www.ytn.co.kr/_ln/0108_202612181037087655 |
+| 참고 | 강한 엘니뇨에 한·페루 손잡았다…기상·기후 협력 강화 | 국민일보 | 2026.12.18 14:52 | https://www.kmib.co.kr/article/20261218500277 |
+| 참고 | 한-페루, 가장 강한 엘니뇨 공동 대응 | 아이뉴스24 | 2026.12.18 10:02 | https://www.inews24.com/view/2038892 |
+| 주요뉴스 3 | 챗GPT 구독료·마라탕도 물가에 들어간다…소비자물가 5년 만에 개편 | 연합뉴스 | 2026.12.18 12:00 | https://www.yna.co.kr/view/AKR20261218059000002 |
+| 참고 | 2025년 기준 소비자물가지수 개편결과 | 대한민국 정책브리핑 | 2026.12.18 | https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794529 |
+| 참고 | 소비자물가 조사에 AI 구독료·마라탕 포함…USB·고사리는 빠져 | 한겨레 | 2026.12.18 14:21 | https://www.hani.co.kr/arti/economy/economy_general/1292635.html |
+| 참고 | 물가에 마라탕·챗GPT 구독료도 반영된다…데이터처, 지수 개편 | 뉴시스 | 2026.12.18 12:05 | https://www.newsis.com/view/NISX20261217_0003913452 |
+| 참고 | 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다…물가 조사 5년 만에 개편 | 이데일리 | 2026.12.18 12:00 | https://www.edaily.co.kr/News/Read?newsId=02833926645679832 |
+| 주요뉴스 4 | 일본, 핵추진 잠수함 도입 검토 공식화…방위비 GDP 3%로, 독도 주장도 되풀이 | 연합뉴스 | 2026.12.18 16:53 | https://www.yna.co.kr/view/AKR20261218108800073 |
+| 참고 | 국방부, 日 독도 영유권 억지 주장에 주한 방위주재관 초치 항의(종합) | 연합뉴스 | 2026.12.18 18:36 | https://www.yna.co.kr/view/AKR20261218154451504 |
+| 참고 | 독도 영유권 억지 주장 되풀이…日 안보 3문서 살펴보니 | 뉴시스 | 2026.12.18 23:17 | https://www.newsis.com/view/NISX20261218_0003915718 |
+| 참고 | 정부, 日 독도 억지 주장에 강력 항의…"역내 평화 기여해야"(종합) | 이데일리 | 2026.12.18 18:51 | https://www.edaily.co.kr/News/Read?newsId=04149206645679832 |
+| 참고 | 日, 핵추진잠수함 도입 내년도 결론 ‘명시’…독도 영유권 억지 주장 되풀이도 | 세계일보 | 2026.12.18 19:27 | https://www.segye.com/newsView/20261218514164 |
+| 사설 | [사설] 판사회의, ‘조희대 탄핵’ 헌재에 맡기고 차분히 지켜봐야 | 한겨레 | 2026.12.18 19:22 | https://www.hani.co.kr/arti/opinion/editorial/1292687.html |
+| 영자 1 | AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM | The Korea Times | 2026.12.18 21:48 KST | https://www.koreatimes.co.kr/world/20261218/ai-powering-data-centres-deepen-water-stress-in-asia-pacific-says-former-mongolian-pm |
+| 영자 2 | Korean literature to reach language learners worldwide through new partnership | The Korea Times | 2026.12.18 12:55 KST | https://www.koreatimes.co.kr/lifestyle/books/20261218/korean-literature-to-reach-language-learners-worldwide-through-new-partnership |
+| 한 줄 1 | 스마트안경 촬영·녹음 표시 권고…화장실·목욕탕 촬영 금지 | 연합뉴스 | 2026.12.18 16:00 | https://www.yna.co.kr/view/AKR20261218110100530 |
+| 한 줄 2 | 작년 일반정부 부채 1천400조원 돌파…GDP 대비 53.3% 역대 최고 | 연합뉴스 | 2026.12.18 10:00 | https://www.yna.co.kr/view/AKR20261218037400002 |
+| 한 줄 3 | 서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장(종합) | 연합뉴스 | 2026.12.18 14:27 | https://www.yna.co.kr/view/AKR20261218107100003 |
+| 한 줄 4 | 李대통령 "美협조에 韓 경제·안보 안정…트럼프 위대한 리더십" | 연합뉴스 | 2026.12.19 06:37 | https://www.yna.co.kr/view/AKR20261219012200001 |
 
 ## 오늘의 내용 출처 (2026-12-18 제3호)
 
