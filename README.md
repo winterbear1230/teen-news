@@ -4,6 +4,7 @@
 
 - **배포 주소**: `https://winterbear1230.github.io/teen-news/` (저장소 `winterbear1230/teen-news`, GitHub Pages)
 - **운영 계정**: `@winterbear1230`
+- **2026-12-20 제5호**: AI 파쇄문서 복원·손동작만으로 스마트폰 비번 추측, 3℃ 오르면 한반도 ‘폭염 뒤 폭우’ 10.6년에 한 번꼴(포스텍), 이 대통령 ‘한은 독립성, 지방 이전 예외 근거 아냐’·한은 반발, 트럼프 ‘무역적자 900억달러’ 압박·한미 정상회담 + 매일경제 사설(EU 틱톡 중독적 설계 과징금) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-19 제4호**: 앤트로픽 AI 생물학 가설 270개, 슈퍼 엘니뇨·한·페루 기상협력, 소비자물가 5년 만의 개편(AI 구독료·마라탕), 일본 안보 3문서·핵추진 잠수함 검토 + 한겨레 사설(판사회의·헌재) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-18 제3호**: AI 해킹 4대 은행 개인정보 유출, 태화강 연어 회귀 0마리, 통합 대한항공 출범, 수능 스마트기기 부정 10년 제재 + 한겨레 사설(원전 공론화) + Korea Times 영자 2편 + 한 줄 뉴스 4건
 - **2026-12-17 제2호**: 2040 탈석탄 로드맵, KAIST 초미세 메모리, 글항아리 ‘AI 가짜 번역가’ 사태, 11월 고용동향 + 한겨레 사설 + Korea Times 영자 2편 + 한 줄 뉴스 4건
@@ -18,7 +19,8 @@ teen-news/
 ├── app.js                데이터 불러오기·렌더링·음성 낭독·형광펜·중심문장 토글·단어 발음·해석 토글
 ├── data/
 │   ├── index.json        호수 목록(날짜·라벨·파일 경로, latest)
-│   ├── latest.json       가장 최근 호(지금은 2026-12-19.json과 동일)
+│   ├── latest.json       가장 최근 호(지금은 2026-12-20.json과 동일)
+│   ├── 2026-12-20.json   제5호 전체 기사 데이터
 │   ├── 2026-12-19.json   제4호 전체 기사 데이터
 │   ├── 2026-12-18.json   제3호 전체 기사 데이터
 │   ├── 2026-12-17.json   제2호 전체 기사 데이터
@@ -129,6 +131,37 @@ teen-news/
 - 반응형: 데스크톱 1440px, 태블릿, 모바일 390px.
 - 화면 정리: 상단 괘선의 ‘아침 7시 신문 · 수능·논술 대비’, 제호 아래 긴 안내 문구, 툴바 아래 요약 안내 줄, 각 섹션 제목 아래 부연 설명을 넣지 않아 기사에 바로 집중할 수 있습니다.
 - 접근성: 건너뛰기 링크, 탭 `role=tablist/aria-selected` + 좌우 방향키, 버튼 `aria-pressed/aria-expanded`, 상태 `aria-live`.
+
+## 오늘의 내용 출처 (2026-12-20 제5호)
+
+| 구분 | 제목 | 언론사 | 발행 | 원문 |
+| --- | --- | --- | --- | --- |
+| 주요뉴스 1 | AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지 | 연합뉴스 | 2026.12.19 17:05 | https://www.yna.co.kr/view/AKR20261219051800009 |
+| 참고 | 스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측 | 전자신문 | 2026.12.19 06:00(발행) | https://www.etnews.com/20261218000413 |
+| 참고 | 파쇄기 문서 맞추고, 엄지 움직임으로 비번 뚫어… AI가 무너뜨린 보안 상식 | 디지털타임스 | 2026.12.19 | https://www.dt.co.kr/article/12101427 |
+| 참고 | 손짓만 보고 폰 비번 맞추다니…AI에 사생활 다 털릴 판 | 한국경제TV | 2026.12.19 | https://m.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190045 |
+| 참고 | GPT-6.3 Astra 입 모양과 비밀번호 추측, 검증된 것과 아닌 것 | nextfor.ai | 2026.12.18 | https://www.nextfor.ai/ko/news/gpt-6-3-astra-surveillance-pin-guessing |
+| 주요뉴스 2 | 산업화 이전보다 3℃ 오르면? 한반도 폭염 뒤 폭우 10.6년에 한 번꼴 | 이미디어(환경미디어) | 2026.12.19 22:42 | https://ecomedia.co.kr/news/newsview.php?ncode=1065606160687824 |
+| 참고 | Once in centuries, now once in decades: Heatwaves followed by heavy rain are on the rise across East Asia | EurekAlert! | 2026.12.17 | https://www.eurekalert.org/news-releases/1156578 |
+| 참고 | Once in centuries, now once in decades: Back-to-back heatwaves and floods are rising in frequency | Open Access Government | 2026.12.18 | https://www.openaccessgovernment.org/once-in-centuries-now-once-in-decades-back-to-back-heatwaves-and-floods-are-rising-in-frequency/217627/ |
+| 참고 | Summers that swing from extreme heat to weeks of heavy rain are becoming more likely in East Asia | Earth.com | 2026.12.18 | https://www.earth.com/climate/summers-that-swing-from-extreme-heat-to-weeks-of-heavy-rain-are-becoming-more-likely-in-east-asia/ |
+| 주요뉴스 3 | 이 대통령 “한은 독립성, 지방 이전 예외 근거 아냐” | 한겨레 | 2026.12.19 01:11(수정 10:57) | https://www.hani.co.kr/arti/politics/politics_general/1292725.html |
+| 참고 | 李대통령,한은에 "지방이전 협조해야…정책독립, 예외근거 아냐" | 연합뉴스 | 2026.12.19 05:47 | https://www.yna.co.kr/view/AKR20261219005200001 |
+| 참고 | 한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안 | 한겨레 | 2026.12.19 08:07 | https://www.hani.co.kr/arti/economy/economy_general/1292748.html |
+| 참고 | 李대통령 “한은도 예외 없다”…지방 이전 반발에 “국가 정책 협조를” | 시사저널 | 2026.12.19 11:31 | https://www.sisajournal.com/news/articleView.html?idxno=398150 |
+| 참고 | 이 대통령 "지방이전 협조"…한은 노조 "전면전" | 연합뉴스TV | 2026.12.19 18:15 | https://www.yna.co.kr/view/MYH20261219011000038 |
+| 주요뉴스 4 | 李대통령, 전작권 "스스로 방어"…트럼프 "적자지속되면 미군철수"(종합2보) | 연합뉴스 | 2026.12.19 08:53 | https://www.yna.co.kr/view/AKR20261219012252001 |
+| 참고 | [한미정상회담] 트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나 | 연합뉴스 | 2026.12.19 09:43 | https://www.yna.co.kr/view/AKR20261219023900003 |
+| 참고 | 트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만” | 한겨레 | 2026.12.19 16:59(수정 17:20) | https://www.hani.co.kr/arti/politics/politics_general/1292747.html |
+| 참고 | 李, 핵잠-원자력 협의 가속 당부…트럼프는 무역적자 부각 | 동아일보 | 2026.12.19 13:45 | https://www.donga.com/news/Politics/article/all/20261219/135230101/1 |
+| 참고 | Trump urges Korea to expand chip investment to narrow $90 bil. trade deficit: Seoul official | The Korea Times | 2026.12.19 15:35 KST | https://www.koreatimes.co.kr/foreignaffairs/20261219/trump-urges-korea-to-expand-chip-investment-to-narrow-90-bil-trade-deficit-seoul-official |
+| 사설 | 중독 부르는 SNS 무한 스크롤·자동 재생에 철퇴 내린 EU | 매일경제 | 2026.12.18 17:07 (12.19 조간) | https://www.mk.co.kr/news/editorial/12237918 |
+| 영자 1 | 'No motorcycle' rule at luxury apartment complex sparks dispute with delivery riders | The Korea Times | 2026.12.19 12:00 KST | https://www.koreatimes.co.kr/southkorea/society/20261219/no-motorcycle-rule-at-luxury-apartment-complex-sparks-dispute-with-delivery-riders |
+| 영자 2 | Seoul museum to display ancient Baekje gilt-bronze cap, shoes | The Korea Times | 2026.12.19 12:00 KST | https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261219/seoul-museum-to-display-ancient-baekje-gilt-bronze-cap-shoes |
+| 한 줄 1 | 실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박 | 연합뉴스 | 2026.12.20 05:43 | https://www.yna.co.kr/view/AKR20261219052600002 |
+| 한 줄 2 | 주유소 기름값 31주째 하락…서울 1,800원대 | 연합뉴스 | 2026.12.19 13:08 | https://www.yna.co.kr/view/MYH20261219005200038 |
+| 한 줄 3 | “강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출 | 매일경제 | 2026.12.19 13:36 | https://www.mk.co.kr/news/economy/12238348 |
+| 한 줄 4 | 시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로 | 동아일보 | 2026.12.19 19:10 | https://www.donga.com/news/Politics/article/all/20261219/135230355/2 |
 
 ## 오늘의 내용 출처 (2026-12-19 제4호)
 

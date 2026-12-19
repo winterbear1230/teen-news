@@ -1,0 +1,731 @@
+{
+  "issue": {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "weekday": "일요일",
+    "edition": 5,
+    "masthead": "아침의 시선",
+    "englishName": "THE TEEN TIMES",
+    "slogan": "매일 아침 7시, 세상을 읽는 청소년의 시선",
+    "tagline": "수능·논술 청소년 신문 — 아침 7시, 오늘의 시사를 읽고 듣습니다",
+    "publishedAt": "2026-12-20T07:00:00+09:00",
+    "updatedAt": "2026-12-20T06:55:00+09:00",
+    "note": "이 호의 모든 기사는 2026년 12월 18일 오후부터 20일 새벽 사이에 보도된 실제 기사를 바탕으로 중3·고1 눈높이에 맞게 정리했습니다. 원문 출처 링크를 함께 확인하세요."
+  },
+  "news": [
+    {
+      "id": "news-1",
+      "category": "과학·AI",
+      "catKey": "science",
+      "title": "AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지",
+      "source": "연합뉴스",
+      "date": "2026-12-19",
+      "time": "17:05",
+      "url": "https://www.yna.co.kr/view/AKR20261219051800009",
+      "sourceTitle": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\"",
+      "related": [
+        {
+          "source": "전자신문",
+          "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+          "url": "https://www.etnews.com/20261218000413"
+        },
+        {
+          "source": "디지털타임스",
+          "title": "파쇄기 문서 맞추고, 엄지 움직임으로 비번 뚫어… AI가 무너뜨린 보안 상식",
+          "url": "https://www.dt.co.kr/article/12101427"
+        },
+        {
+          "source": "한국경제TV",
+          "title": "손짓만 보고 폰 비번 맞추다니…AI에 사생활 다 털릴 판",
+          "url": "https://m.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190045"
+        },
+        {
+          "source": "nextfor.ai",
+          "title": "GPT-6.3 Astra 입 모양과 비밀번호 추측, 검증된 것과 아닌 것",
+          "url": "https://www.nextfor.ai/ko/news/gpt-6-3-astra-surveillance-pin-guessing"
+        }
+      ],
+      "summary": "오픈AI의 최신 모델 ‘GPT-6.3 아스트라’를 이용해 잘게 파쇄된 문서를 복원하고, 화면이 보이지 않는 영상에서 손가락 움직임만으로 스마트폰 비밀번호를 맞히는 시연이 잇따라 공개됐다. 편리함 뒤에 숨은 사생활 침해 우려와 함께, 시연 영상의 성능을 그대로 믿기 어렵다는 지적도 나온다.",
+      "keyPoints": [
+        "스탠퍼드대 학생이 GPT-6.3 아스트라로 파쇄 문서 조각 약 180개를 복원했다고 주장…월 200달러짜리 ‘챗GPT 프로’ 구독으로 실행",
+        "평가업체 인텔리전스.AI의 시험에서 아스트라는 화면이 가려진 손동작 영상 5개 중 4개에서 4자리 비밀번호를 맞혀…클로드 오퍼스 5.5는 모두 거부",
+        "입 모양 판독은 단어의 약 3분의 1만 맞혀…시연 영상만으로 AI 성능을 판단해선 안 된다는 지적"
+      ],
+      "body": [
+        "잘게 파쇄된 문서를 인공지능(AI)이 조각맞춤 퍼즐처럼 되살려내고, 화면이 가려진 스마트폰 영상에서 손가락의 움직임만 보고 입력한 비밀번호를 알아내는 시연이 잇따라 공개되면서 사생활 침해 우려가 커지고 있다. 미국 월스트리트저널(WSJ)에 따르면 오픈AI에서 인턴으로 일한 적이 있는 미국 스탠퍼드대 전산과 3학년생 테이스 시모니언은 최근 소셜미디어 X에 파쇄 문서를 복원하는 영상을 올렸다. 그는 올해 미국 법무부가 파쇄된 상태의 사진으로 공개했던 성범죄자 제프리 엡스틴 사건 관련 자료를 오픈AI가 지난 11일 공개한 ‘GPT-6.3 아스트라’ 모델에 읽게 해, 인력 배치에 관한 이메일과 항공편 예약 내역 등 문서 단편 약 180개를 복원했다고 주장했다.",
+        "시모니언은 이 작업에 월 200달러(약 27만원)짜리 ‘챗GPT 프로’ 구독을 이용했으며, “조각을 맞추는 작업 대부분은 모델이 했다”고 말했다. 그는 “우리가 문서 파쇄기를 안전하다고 여겼다는 게 좀 안타깝다”고도 했다. 파쇄기는 종이를 가느다란 조각으로 잘라 내용을 읽을 수 없게 하는 물리적 보안 수단으로 여겨졌지만, 조각의 모양과 글자 일부를 수천 장의 문서 데이터와 비교해 원래 순서와 문장을 추정하는 AI가 등장하면서 그 전제가 흔들리고 있다.",
+        "비밀번호를 겨냥한 시험도 이어졌다. 독립 평가업체 인텔리전스.AI는 오픈AI와 구글, 앤트로픽의 최근 모델들에 저해상도 영상 5개를 보여주고 휴대전화 비밀번호를 맞혀 보라고 했다. 영상에는 한 손으로 휴대전화를 들고 같은 손의 엄지로 화면을 누르는 모습이 담겼을 뿐, 카메라는 반대편에서 찍어 화면은 전혀 보이지 않았다. 영상마다 네 자리 비밀번호를 맞힐 기회를 10번씩 준 결과 GPT-6.3 아스트라는 5개 중 4개에서 정답을 찾아냈고, 지난달 출시된 구글 ‘제미나이 4 네온’은 5개 중 1개에서 맞혔다. 반면 앤트로픽의 ‘클로드 오퍼스 5.5’는 다섯 번 모두 요청을 거부했고, 안전장치를 일부 완화한 뒤에도 하나도 맞히지 못했다.",
+        "다만 온라인 시연 영상만으로 AI의 성능을 판단해서는 안 된다는 지적도 나온다. 독립 평가기관 아레나.AI는 사람 다섯 명이 카메라를 정면으로 보고 말하는 소리 없는 영상을 GPT-6.3 아스트라에 보여주고 무슨 말을 했는지 물었지만, 맞힌 단어는 전체의 약 3분의 1에 그쳤다. 담당자인 피터 고스테프는 “쓸 만한 수준에는 한참 못 미친다”며 입 모양 판독의 정확도가 90%여도 뜻을 크게 오해하게 만들 수 있다고 지적했다. 전자신문도 이번 시험이 스마트폰 잠금을 실제로 푼 것이 아니라 후보 10개를 제시한 데 불과하고, 실험 규모가 5건뿐이라는 점을 짚었다.",
+        "그러나 AI가 영상과 소리, 사람의 동작을 입체적으로 해석하는 능력을 갖추면서 ‘가리면 안전하다’는 물리적 보안의 상식이 흔들릴 수 있다는 전망은 힘을 얻고 있다. WSJ는 “AI 모델의 성능이 빠르게 향상되고 카메라가 달린 기기가 널리 보급되면서 기존의 사생활 보호 기준이 여전히 통하는지 알아보려는 실험이 잇따르고 있다”고 전했다. 인텔리전스.AI 공동창업자 그레이스 리는 “보안은 위협에 맞서며 발전하는 분야”라며 “고려해야 할 새로운 위험이 생기거나 새로운 사실이 발견될 때마다 그에 대응하는 방식도 달라질 것”이라고 말했다."
+      ],
+      "mainSentences": [
+        "파쇄기는 종이를 가느다란 조각으로 잘라 내용을 읽을 수 없게 하는 물리적 보안 수단으로 여겨졌지만, 조각의 모양과 글자 일부를 수천 장의 문서 데이터와 비교해 원래 순서와 문장을 추정하는 AI가 등장하면서 그 전제가 흔들리고 있다.",
+        "다만 온라인 시연 영상만으로 AI의 성능을 판단해서는 안 된다는 지적도 나온다."
+      ],
+      "quote": {
+        "text": "우리가 문서 파쇄기를 안전하다고 여겼다는 게 좀 안타깝다",
+        "who": "테이스 시모니언 스탠퍼드대 3학년생 (연합뉴스, 2026.12.19.)"
+      },
+      "background": [
+        {
+          "term": "파쇄와 복원",
+          "desc": "문서 파쇄기는 종이를 가늘게 잘라 내용을 읽기 어렵게 만든다. AI는 잘린 조각의 가장자리 모양과 글자 조각을 확률적으로 비교해 원래 순서를 추정할 수 있다. 다만 조각이 사진 등으로 남아 있어야 한다는 전제가 붙는다."
+        },
+        {
+          "term": "개인식별번호(PIN)와 생체인증",
+          "desc": "스마트폰 잠금에 쓰는 짧은 숫자 암호다. 지문·얼굴 인식 같은 생체인증과 함께 쓰이며, 여러 번 틀리면 입력을 제한하는 기능이 있어 ‘후보를 좁히는 것’과 ‘실제 잠금 해제’는 다르다."
+        },
+        {
+          "term": "멀티모달 AI",
+          "desc": "글자뿐 아니라 이미지, 영상, 소리를 함께 이해하는 AI다. 영상의 여러 장면을 이어 보고 움직임과 소리에서 결론을 끌어낼 수 있다."
+        },
+        {
+          "term": "AI 안전장치(가드레일)",
+          "desc": "타인의 개인정보를 알아내는 데 쓰일 수 있는 요청을 거부하거나 답변의 확신도를 낮추도록 모델에 걸어 둔 장치다. 모델마다 거부 기준이 달라 같은 시험에서도 결과가 갈린다."
+        }
+      ],
+      "discussion": [
+        "AI가 영상만으로 비밀번호를 추측할 수 있다면, 우리가 꼭 가려야 할 것은 무엇이 될까?",
+        "시연 영상의 주장과 독립 기관의 검증 결과가 다를 때, 우리는 무엇을 근거로 기술의 성능을 판단해야 할까?",
+        "AI 기업이 위험한 요청을 거부하는 것과 더 유능한 기술을 개발하는 것 사이의 경계는 어디일까?",
+        "영상 분석 기술이 범죄 수사에 도움이 되면서 동시에 사생활을 침해할 수 있다. 기술 활용의 기준을 어떻게 세워야 할까?"
+      ],
+      "keywords": [
+        "GPT-6.3 아스트라",
+        "파쇄문서 복원",
+        "멀티모달 AI",
+        "개인식별번호",
+        "생체인증",
+        "AI 안전장치",
+        "사생활 보호"
+      ]
+    },
+    {
+      "id": "news-2",
+      "category": "환경·기후",
+      "catKey": "science",
+      "title": "산업화 이전보다 3℃ 오르면? 한반도 ‘폭염 뒤 폭우’ 10.6년에 한 번꼴",
+      "source": "이미디어(환경미디어)",
+      "date": "2026-12-19",
+      "time": "22:42",
+      "url": "https://ecomedia.co.kr/news/newsview.php?ncode=1065606160687824",
+      "sourceTitle": "산업화 이전보다 3℃ 오르면? 한반도 폭염 뒤 폭우 10.6년에 한 번꼴",
+      "related": [
+        {
+          "source": "EurekAlert!",
+          "title": "Once in centuries, now once in decades: Heatwaves followed by heavy rain are on the rise across East Asia",
+          "url": "https://www.eurekalert.org/news-releases/1156578"
+        },
+        {
+          "source": "Open Access Government",
+          "title": "Once in centuries, now once in decades: Back-to-back heatwaves and floods are rising in frequency",
+          "url": "https://www.openaccessgovernment.org/once-in-centuries-now-once-in-decades-back-to-back-heatwaves-and-floods-are-rising-in-frequency/217627/"
+        },
+        {
+          "source": "Earth.com",
+          "title": "Summers that swing from extreme heat to weeks of heavy rain are becoming more likely in East Asia",
+          "url": "https://www.earth.com/climate/summers-that-swing-from-extreme-heat-to-weeks-of-heavy-rain-are-becoming-more-likely-in-east-asia/"
+        }
+      ],
+      "summary": "포스텍 연구팀이 대규모 기후 모의실험을 분석한 결과, 2020년처럼 6월 폭염 뒤 7~8월 집중호우가 이어지는 ‘복합 극한기상’이 한반도에서 현재는 223년에 한 번꼴이지만, 지구 평균기온이 산업화 이전보다 3℃ 오르면 10.6년에 한 번꼴로 잦아든다고 밝혔다.",
+      "keyPoints": [
+        "포스텍 민승기 교수·심채연 연구원팀, 옥스퍼드대·임페리얼칼리지런던과 공동 연구…국제학술지 ‘웨더 앤드 클라이밋 익스트림스’ 12월호 게재",
+        "가상의 여름 수천 번 모의…자연 요인만 반영한 기후보다 복합 극한기상이 한반도 4.6배, 일본 남부 10배, 중국 양쯔강 남부 12.5배 잦아",
+        "1.5℃ 땐 32년, 2℃ 땐 27년, 3℃ 땐 10.6년에 한 번꼴…온실가스 감축과 복합재난 맞춤형 적응 필요"
+      ],
+      "body": [
+        "여름철에 폭염과 집중호우가 잇따라 덮치는 ‘복합 극한기상’이 기후변화로 훨씬 잦아지고 있다는 연구 결과가 나왔다. 포항공과대(포스텍) 환경공학부의 심채연 석박사 통합과정 연구원과 민승기 교수가 주도하고 영국 임페리얼칼리지런던과 옥스퍼드대 연구진이 참여한 이번 연구는 국제학술지 ‘웨더 앤드 클라이밋 익스트림스’ 12월호에 실렸다. 연구팀은 2020년 동아시아에서 6월에 이례적인 더위가 이어진 뒤 7~8월에 집중호우가 쏟아져 한국과 일본, 중국에서 인명과 재산 피해가 난 사례에 주목했다.",
+        "한여름 안에 고온과 호우가 잇달아 나타나는 일은 워낙 드물어서, 관측 기록만으로는 인간 활동이 그 발생 확률을 얼마나 바꿨는지 가늠하기 어렵다. 그래서 연구팀은 지역 기후모델 시스템 ‘웨더앳홈(Weather@Home)’으로 동아시아의 여름을 약 25km 간격의 격자로 수천 차례나 모의했다. 태양·화산 활동 등 자연 요인만 반영한 가상의 기후와 온실가스·에어로졸 등 인간 활동까지 반영한 기후를 비교해, 한반도와 일본 남부, 중국 양쯔강 유역 남부에서 6월 고온과 7~8월 집중호우가 같은 해에 이어질 가능성을 계산했다.",
+        "그 결과 자연 요인만 반영한 기후에 견줘 복합 극한기상의 발생 확률은 한반도에서 약 4.6배, 일본 남부에서 약 10배, 중국 양쯔강 유역 남부에서 약 12.5배로 높아졌다. 위험을 키운 주된 요인은 온실가스 증가에 따른 기온 상승이었다. 6월에 이례적으로 더울 가능성이 커지면서, 뒤이은 집중호우와 한 해에 겹칠 확률도 함께 높아진 것이다. 반면 7~8월 극한강수 자체의 변화 양상은 지역마다 달랐다.",
+        "앞으로의 전망은 더 뚜렷하다. 연구팀은 산업화 이전 대비 지구 평균기온이 1.5℃, 2℃, 3℃ 높아진 경우를 각각 분석했다. 한반도에서 2020년 수준의 복합 극한기상이 나타날 평균 간격은 1.5℃에서 약 32년, 2℃에서 약 27년, 3℃에서 10.6년으로 줄었다. 지금 기후에서 223년에 한 번꼴이던 일이 3℃가 오르면 10년에 한 번꼴로 벌어질 수 있다는 뜻이다.",
+        "민승기 교수는 온실가스 감축과 함께 지역별 복합재난의 특성을 반영한 기후 적응이 필요하다고 밝혔다. 폭염과 호우에 각각 대비하는 계획에서도 두 현상이 한 계절에 잇따라 닥칠 가능성을 함께 살펴야 한다는 것이 이번 연구의 시사점이다. 폭염으로 지친 사람과 시설이 집중호우까지 연달아 견뎌야 할 때 피해가 눈덩이처럼 커지는 만큼, 한 가지 재난만을 전제로 한 대비로는 부족하다는 것이다."
+      ],
+      "mainSentences": [
+        "위험을 키운 주된 요인은 온실가스 증가에 따른 기온 상승이었다.",
+        "한반도에서 2020년 수준의 복합 극한기상이 나타날 평균 간격은 1.5℃에서 약 32년, 2℃에서 약 27년, 3℃에서 10.6년으로 줄었다."
+      ],
+      "quote": {
+        "text": "온실가스 감축과 함께 지역별 복합재난의 특성을 반영한 기후 적응이 필요하다",
+        "who": "민승기 포스텍 환경공학부 교수 (이미디어, 2026.12.19.)"
+      },
+      "background": [
+        {
+          "term": "복합 극한기상",
+          "desc": "폭염 뒤에 집중호우가 덮치는 것처럼 두 가지 이상의 극단적 날씨가 짧은 기간에 잇달아 일어나는 현상이다. 한 번의 타격보다 피해가 훨씬 커질 수 있다."
+        },
+        {
+          "term": "앙상블 기후 모의실험",
+          "desc": "같은 여름을 초기 조건만 조금씩 바꿔 수백~수천 번 컴퓨터로 다시 계산해 보는 방법이다. 관측 기록이 적은 드문 사건의 발생 확률을 추정하는 데 쓰인다."
+        },
+        {
+          "term": "기후 귀속(Attribution)",
+          "desc": "“이 폭염·폭우가 기후변화 때문에 얼마나 더 자주 일어나게 됐나”를, 자연 요인만 있는 가상 세계와 비교해 수치로 따지는 연구다."
+        },
+        {
+          "term": "재현기간",
+          "desc": "같은 강도의 사건이 평균적으로 몇 년에 한 번 일어나는지를 나타내는 값이다. 기간이 짧아질수록 그 사건이 더 자주 발생한다는 뜻이다."
+        }
+      ],
+      "discussion": [
+        "폭염과 폭우가 ‘한 번씩’ 올 때보다 ‘잇달아’ 올 때 피해가 왜 더 커질까? 구체적인 예를 들어 보자.",
+        "223년에 한 번꼴이던 일이 3℃ 상승으로 10.6년에 한 번꼴이 된다. 확률이 몇 배 높아진 것인지, 위험을 숫자로 보여 주는 것이 왜 중요한지 생각해 보자.",
+        "기후변화의 책임을 따지는 ‘기후 귀속’ 연구는 국제 회의나 재판에서 어떻게 쓰일 수 있을까?",
+        "폭염 대책과 호우 대책을 따로 세우는 것과 함께 세우는 것은 어떻게 다를까?"
+      ],
+      "keywords": [
+        "복합 극한기상",
+        "기후 귀속",
+        "앙상블 기후모델",
+        "웨더앳홈",
+        "재현기간",
+        "온실가스",
+        "포스텍"
+      ]
+    },
+    {
+      "id": "news-3",
+      "category": "경제",
+      "catKey": "economy",
+      "title": "이 대통령 “한은 독립성, 지방 이전 예외 근거 아냐”…한은 반발",
+      "source": "한겨레",
+      "date": "2026-12-19",
+      "time": "01:11",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1292725.html",
+      "sourceTitle": "이 대통령 “한은 독립성, 지방 이전 예외 근거 아냐”",
+      "related": [
+        {
+          "source": "연합뉴스",
+          "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+          "url": "https://www.yna.co.kr/view/AKR20261219005200001"
+        },
+        {
+          "source": "한겨레",
+          "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1292748.html"
+        },
+        {
+          "source": "시사저널",
+          "title": "李대통령 “한은도 예외 없다”…지방 이전 반발에 “국가 정책 협조를”",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398150"
+        },
+        {
+          "source": "연합뉴스TV",
+          "title": "이 대통령 \"지방이전 협조\"…한은 노조 \"전면전\"",
+          "url": "https://www.yna.co.kr/view/MYH20261219011000038"
+        }
+      ],
+      "summary": "이재명 대통령이 한국은행 본점의 지방 이전을 두고 “정책의 독립성은 철저히 보장하겠지만 그것이 이전의 예외 근거가 될 수는 없다”며 협조를 요구했다. 한은 총재와 직원 1,400여 명은 중앙은행의 신뢰가 훼손될 수 있다며 반대 집회를 열었고, 정부는 23일 제2차 공공기관 지방 이전 계획을 발표할 예정이다.",
+      "keyPoints": [
+        "이 대통령, SNS에 “금리 결정 등 정책 독립성은 보장하되 공공기관 지방 이전의 예외 근거는 아냐”…“국토 균형 발전 위한 백년대계”",
+        "한은 총재·간부·직원 연이어 반대…18일 청와대 인근 집회에 노조 추산 1,400여 명 참석, 노조는 창립 첫 총파업 찬반 투표도 추진",
+        "세종 이전에 9,600억~1조 원 이상·최소 8년 소요…주된 사무소를 서울에 두도록 한 한국은행법 7조 개정도 필요"
+      ],
+      "body": [
+        "이재명 대통령이 한국은행 본점을 지방으로 옮기는 데 반발하는 한은 임직원들에게 국가 정책에 협조해 달라고 공개적으로 요구했다. 한미 정상회담을 위해 미국을 방문 중인 이 대통령은 19일(한국시간) 사회관계망서비스(SNS) 엑스에 올린 글에서 “정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방 이전이라는 국가적 정책의 예외 근거가 될 수는 없다”며 “아쉽고 불편하겠지만, 국민을 위한 국가 정책에 협조하기 바란다”고 밝혔다. 그는 다른 공직자들도 지방 이전을 원하지 않지만 불편과 불이익을 감수한다며 “행정기관 및 공공기관의 지방 이전은 국토 균형 발전 등 국가의 백년지대계를 위해 불가피한 것”이라고 덧붙였다.",
+        "갈등은 지난 16일 정부가 한은 본사를 세종으로 이전할 계획이라는 내용이 알려지면서 불거졌다. 신현송 한은 총재는 곧바로 긴급 간부회의를 소집하고, 정치와 행정으로부터 독립해 정책을 수행해야 할 중앙은행이 “정부 방침으로 본점을 이전하는 것은 우리나라 중앙은행 제도에 대한 대내외 신뢰를 훼손함은 물론 대외 신인도에도 부정적 영향을 미칠 것”이라고 반대 의사를 밝혔다. 이어 간부와 일반 직원들도 잇따라 성명을 냈고, 18일에는 노조 추산 1,400여 명이 청와대 인근에서 집회를 열었다. 노조는 창립 이래 첫 총파업을 위한 찬반 투표도 추진하고 있다.",
+        "한은은 현실적·법적 제약이 크다고 본다. 금고 같은 화폐수급시설을 갖춘 본점을 세종으로 옮기는 데 9,600억~1조 원 이상이 들고 최소 8년이 걸릴 것으로 추산된다. 현행 한국은행법 7조는 한은의 주된 사무소를 서울특별시에 두도록 정하고 있어, 본점을 옮기려면 법 개정도 먼저 이뤄져야 한다. 19일에는 노조가 서울 중구 한은 화폐박물관 앞에서 집회를 열고 “한은이 몰랐으면 기습 발표하려 했나. 이게 민주주의 절차에 맞나”라며 정부와 여당에 공개 토론을 촉구했다.",
+        "정부는 23일 한성숙 국무총리 등이 참석한 가운데 제2차 공공기관 지방 이전 계획을 내놓는다. 국방·외교처럼 수도권에 남아야 할 특별한 사유가 있는 기관을 빼고는 원칙적으로 모두 이전 대상에 넣는다는 방침이다. 이 대통령의 메시지는 발표를 나흘 앞두고 한은의 반발을 정면 돌파하겠다는 뜻으로 풀이된다. 김이탁 국토교통부 1차관은 “발표도 하기 전에 과하게 반응하는 것은 유감스럽다”고 말했다.",
+        "중앙은행을 경제·금융의 중심지에 둬야 하는 이유는 통화정책이 시장의 기대와 신뢰를 바탕으로 작동하기 때문이다. 금리를 결정하는 기관이 정부의 눈치를 보거나 정치적 압력에 흔들린다는 의심이 커지면, 물가를 잡으려는 정책도 효과를 잃기 쉽다. 반대로 수도권에 몰린 행정·공공기관을 옮겨 지역경제를 살려야 한다는 요구도 오래된 과제다. ‘중앙은행의 독립성’과 ‘국토 균형 발전’이라는 두 가치가 정면으로 부딪힌 이번 논쟁이 23일 발표를 앞두고 어떻게 풀릴지 주목된다."
+      ],
+      "mainSentences": [
+        "정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방 이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
+        "현행 한국은행법 7조는 한은의 주된 사무소를 서울특별시에 두도록 정하고 있어, 본점을 옮기려면 법 개정도 먼저 이뤄져야 한다."
+      ],
+      "quote": {
+        "text": "정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방 이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
+        "who": "이재명 대통령, SNS 게시 글 (한겨레, 2026.12.19.)"
+      },
+      "background": [
+        {
+          "term": "중앙은행의 독립성",
+          "desc": "중앙은행이 정부나 정치권의 압력 없이 금리와 물가 목표를 스스로 결정해야 한다는 원칙이다. 정치인이 선거를 앞두고 금리를 쉽게 풀지 못하게 하려는 장치로, 헌법과 한국은행법이 이를 뒷받침한다."
+        },
+        {
+          "term": "통화정책",
+          "desc": "중앙은행이 금리와 시중 통화량을 조절해 물가와 경기를 안정시키는 정책이다. 정책의 효과는 사람들의 기대에 크게 좌우돼 “중앙은행이 무엇을 하겠다고 믿게 하는가”가 중요하다."
+        },
+        {
+          "term": "국토 균형 발전",
+          "desc": "수도권에 집중된 행정기관과 공공기관을 다른 지역으로 옮겨 일자리와 인구를 분산하려는 정책이다. 세종시의 정부청사 이전도 그 일환이다."
+        },
+        {
+          "term": "공공기관 지방 이전",
+          "desc": "국가균형발전을 명분으로 추진되지만, 기관의 기능 특성과 비용, 전문 인력 확보 문제를 두고 찬반이 갈린다. 정부는 23일 2차 이전 계획을 발표한다."
+        }
+      ],
+      "discussion": [
+        "중앙은행을 지방으로 옮기는 것이 통화정책의 독립성과 신뢰를 정말 훼손할까? 찬반의 근거를 각각 말해 보자.",
+        "‘국토 균형 발전’과 ‘정책의 전문성·효율성’이 충돌할 때 어떤 기준으로 우선순위를 정해야 할까?",
+        "정부가 공식 발표 전에 정책 방향을 SNS로 밝히는 방식을 어떻게 평가해야 할까?",
+        "기관 이전에 드는 비용(1조 원, 8년)과 얻을 효과를 누가, 어떤 방식으로 따져 결정해야 할까?"
+      ],
+      "keywords": [
+        "한국은행",
+        "중앙은행 독립성",
+        "지방 이전",
+        "세종시",
+        "국토 균형 발전",
+        "통화정책",
+        "공공기관 지방 이전"
+      ]
+    },
+    {
+      "id": "news-4",
+      "category": "국제",
+      "catKey": "international",
+      "title": "트럼프 ‘무역적자 900억달러’ 청구서…“적자 계속되면 미군 철수”",
+      "source": "연합뉴스",
+      "date": "2026-12-19",
+      "time": "08:53",
+      "url": "https://www.yna.co.kr/view/AKR20261219012252001",
+      "sourceTitle": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
+      "related": [
+        {
+          "source": "연합뉴스",
+          "title": "[한미정상회담] 트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
+          "url": "https://www.yna.co.kr/view/AKR20261219023900003"
+        },
+        {
+          "source": "한겨레",
+          "title": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만”",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1292747.html"
+        },
+        {
+          "source": "동아일보",
+          "title": "李, 핵잠-원자력 협의 가속 당부…트럼프는 무역적자 부각",
+          "url": "https://www.donga.com/news/Politics/article/all/20261219/135230101/1"
+        },
+        {
+          "source": "The Korea Times",
+          "title": "Trump urges Korea to expand chip investment to narrow $90 bil. trade deficit: Seoul official",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/trump-urges-korea-to-expand-chip-investment-to-narrow-90-bil-trade-deficit-seoul-official"
+        }
+      ],
+      "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일(현지시간) 플로리다의 마러라고 리조트에서 정상회담을 열었다. 이 대통령은 전시작전통제권 조기 환수와 핵추진 잠수함·원자력 협력을 요청했지만, 트럼프 대통령은 한국에 대한 무역적자 900억 달러를 거론하며 주한미군 철수 가능성까지 꺼내 압박했다.",
+      "keyPoints": [
+        "이 대통령 “우리 스스로 대한민국 방어”…GDP 대비 3.5% 국방비 증액 목표 강조, 전작권 환수·핵잠·원자력 협력 요청",
+        "트럼프 “한국에 900억달러 무역적자에 군대까지 돌봐…적자 계속되면 철수해야”…“내년 김정은과 회동 잡힐 듯”",
+        "무역법 301조로 관세율 최대 25% 여지, 알래스카 LNG 등 대미 투자 압박…전문가 “손에 잡히는 성과 없어”"
+      ],
+      "body": [
+        "이재명 대통령과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다주 팜비치의 마러라고 리조트에서 정상회담을 열었다. 회담은 트럼프 대통령의 사적 공간에서 즉흥적으로 이어졌고, 두 정상은 모두발언에서 서로를 향한 덕담을 나눴다. 이 대통령은 “모든 국가는 자기 국가의 방어를 스스로 책임져야 한다”며 전시작전통제권(전작권) 환수와 핵추진 잠수함, 원자력 협정 개정 등을 놓고 미국의 협력을 요청했다. 그는 “트럼프 대통령이 우리에게 요청한 것처럼 장기적으로 GDP(국내총생산) 대비 3.5% 지출을 목표로 국방비를 계속 증액해가고 있다”고도 했다.",
+        "트럼프 대통령은 답 대신 경제 문제를 꺼내 들었다. 그는 “우리는 매우 좋은 관계를 갖고 있지만 우리는 패하고 있다. 한국에 대한 무역적자가 900억 달러(약 121조원)에 달할 뿐 아니라 군대까지 우리가 돌보고 있다”며 “우리는 이 문제를 바로잡아야 한다. 그렇지 않으면 우리는 철수해야 할 것”이라고 말했다. 주한미군 규모를 2만8,500명이 아닌 4만5,000명으로 수차례 잘못 말하기도 했다. 이 발언은 주한미군 주둔을 고리로 추가 대미 투자와 방위비 부담을 요구하기 위한 압박성 발언으로 풀이된다.",
+        "무역적자 문제는 실제 협상에서 부담으로 작용할 전망이다. 연합뉴스에 따르면 올해 11월 누적 기준 대미 무역흑자는 사상 처음으로 1,200억 달러를 넘어 지난해 연간 흑자(495억 달러)의 두 배를 웃돌았다. 인공지능(AI) 투자 열풍으로 반도체 수출이 호조를 보인 결과지만, 미국 무역대표부(USTR)는 과잉생산 조사에서 반도체를 한국의 구조적 과잉생산 분야로 지목하며 관세율을 25%까지 올릴 여지를 남겨 두고 있다. 백악관은 회담 직전 배포한 자료에서 한국의 대미 투자 3,500억 달러 가운데 알래스카 액화천연가스(LNG) 파이프라인 건설에 500억 달러 이상이 포함된다고 강조했다.",
+        "전문가들은 회담 성과가 크지 않았다고 평가한다. 이병철 경남대 교수는 한겨레에 “전작권 등 핵심 사안에서 손에 잡히는 결과 없이 각자 할 이야기만 한 것으로 보인다”고 말했다. 박원곤 이화여대 교수는 “동맹을 거래 비용 관점에서 보는 트럼프 대통령의 동맹관이 다시 확인됐다”며 “안보와 경제를 연계해 압박할수록 미국이 우위를 차지하는 점을 이용하는 것”이라고 짚었다. 유지훈 한국국방연구원 연구위원은 주한미군이 미국의 인도·태평양 전략에서도 중요한 역할을 하기 때문에 경제적 비용만으로 주둔 여부가 결정되기 어렵다고 분석했다.",
+        "이번 회담은 동맹이 ‘군사 협력’을 넘어 ‘거래’의 대상이 되는 시대를 보여 준다. 한국은 안보를 위해 미국의 협력이 필요하지만, 미국은 그 대가로 무역 불균형 해소와 투자 확대를 요구한다. 트럼프 대통령은 북한과의 대화도 언급했다. 그는 “내년 중 어느 시점에 나와 김정은 간 회동 일정이 잡힐 것 같다”며 “김정은과 이 대통령 사이에 대화가 없었던 것으로 생각한다”고 말했고, 이 대통령은 김 위원장과 대화한 적이 있느냐는 질문에 손을 저으며 “전혀”라고 답했다."
+      ],
+      "mainSentences": [
+        "이 발언은 주한미군 주둔을 고리로 추가 대미 투자와 방위비 부담을 요구하기 위한 압박성 발언으로 풀이된다.",
+        "한국은 안보를 위해 미국의 협력이 필요하지만, 미국은 그 대가로 무역 불균형 해소와 투자 확대를 요구한다."
+      ],
+      "quote": {
+        "text": "우리는 매우 좋은 관계를 갖고 있지만, 우리는 패하고 있다. 한국에 대한 무역적자가 900억 달러에 달할 뿐 아니라 군대까지 우리가 돌보고 있다",
+        "who": "도널드 트럼프 미국 대통령 (연합뉴스, 2026.12.19.)"
+      },
+      "background": [
+        {
+          "term": "무역수지와 무역적자",
+          "desc": "수출액에서 수입액을 뺀 것이 무역수지다. 미국 입장에서 한국에 수출한 것보다 한국에서 수입한 것이 많으면 ‘대한(對韓) 무역적자’가 된다. 한국은 반도체를 많이 팔아 대미 흑자가 크다."
+        },
+        {
+          "term": "관세와 무역법 301조",
+          "desc": "미국이 조사 결과를 근거로 상대국의 관행이 불공정하다고 판단하면 수입품에 높은 관세를 매길 수 있다. 우리나라는 관세 15% 상한을 지켰지만 25%까지 오를 여지가 남아 있다."
+        },
+        {
+          "term": "전시작전통제권",
+          "desc": "한국군의 작전통제권은 평시에는 한국이, 전시에는 미군이 행사하는 구조다. 전작권을 환수하면 한국이 주도하되, 미군의 정보·감시 자산 등 협력은 계속 필요하다."
+        },
+        {
+          "term": "동맹의 ‘거래화’",
+          "desc": "트럼프 행정부는 무역적자를 줄이려고 상대국에 관세를 매기거나 미국에 공장·에너지 사업 투자를 요구한다. 안보와 경제를 한 협상에서 묶어 요구하는 것이 특징이다."
+        }
+      ],
+      "discussion": [
+        "무역적자를 ‘불공정’이라고 보는 관점과 ‘각국이 잘하는 것을 파는 자연스러운 결과’라는 관점은 어떻게 다를까?",
+        "안보 협력과 경제 이익을 한 협상에서 묶어 거래하는 외교는 작은 나라에 어떤 기회와 위험을 줄까?",
+        "주한미군 철수 가능성을 언급하는 것은 실제 정책이라기보다 협상 카드라는 분석이 많다. 협상 카드로 동맹을 흔드는 것은 어떤 영향을 미칠까?",
+        "한국은 대미 무역흑자를 줄여야 할까, 반도체 경쟁력을 지켜야 할까? 두 목표를 함께 가질 수 있을까?"
+      ],
+      "keywords": [
+        "한미 정상회담",
+        "무역적자",
+        "대미 투자",
+        "알래스카 LNG",
+        "주한미군",
+        "전시작전통제권",
+        "관세"
+      ]
+    }
+  ],
+  "editorial": {
+    "id": "editorial-1",
+    "kicker": "오늘의 사설",
+    "title": "중독 부르는 SNS 무한 스크롤·자동 재생에 철퇴 내린 EU",
+    "source": "매일경제",
+    "date": "2026-12-18",
+    "time": "17:07",
+    "url": "https://www.mk.co.kr/news/editorial/12237918",
+    "sourceTitle": "중독 부르는 SNS 무한 스크롤·자동 재생에 철퇴 내린 EU [사설]",
+    "summary": "매일경제는 사설에서 유럽연합(EU)이 틱톡의 ‘중독적 설계’를 이유로 사상 최대 규모인 19억1,000만 유로 과징금을 부과한 결정이, 청소년 SNS 규제를 검토 중인 우리 정부에 중요한 시사점을 준다고 평가했다. 이용자의 접근을 일괄적으로 막는 데서 그치지 말고, 과몰입을 부추기는 서비스 설계를 바꾸는 데 규제의 초점을 맞춰야 한다는 것이다.",
+    "summaryParas": [
+      "매일경제는 19일자 사설에서 유럽연합(EU)이 소셜미디어 틱톡에 ‘중독적 설계’로 이용자의 신체·정신 건강을 해친다는 이유로 19억1,000만유로(약 2조7,500억원)의 과징금을 부과했다고 짚었다. 이는 EU 디지털서비스법(DSA) 시행 이후 최대 규모의 과징금이다. EU는 화면을 내릴 때마다 새 콘텐츠가 나타나는 무한 스크롤과 자동 재생, 고도로 개인화된 추천 알고리즘 등이 과도하고 강박적인 이용을 부추겼다고 지적했다. 그러면서 무한 스크롤 등 중독성 있는 기능을 제거하고 미성년자의 야간 이용을 차단하라고 명령했다.",
+      "사설은 플랫폼의 콘텐츠뿐 아니라 서비스를 제공하는 방식에도 사회적 책임을 물었다는 점에서 주목할 만하다고 평가했다. EU 조사에 따르면 미성년 틱톡 이용자의 15%가 하루 4시간 이상 틱톡을 이용한다. 자기통제력이 충분히 발달하지 않은 청소년의 SNS 과몰입은 집중력 저하와 수면 부족, 불안·우울 증상 등으로 이어질 수 있다. EU 집행위원이 틱톡을 ‘미성년자도 24시간 이용할 수 있는 슬롯머신’에 비유한 것도 이런 맥락에서다.",
+      "청소년을 SNS 폐해로부터 보호하려는 움직임은 세계적으로 확산하고 있다. 호주가 지난해 12월 16세 미만 청소년의 SNS 계정 가입을 금지한 데 이어 영국과 캐나다 등도 유사한 규제를 추진하고 있다. 브라질은 16세 미만 청소년 계정을 보호자 계정과 연동하도록 하고 중독 유발 기능을 제공하지 못하도록 했다. 사설은 EU의 결정이 청소년 SNS 규제를 추진 중인 우리에게 시사하는 바가 크다고 본다. 정부는 14세 미만의 SNS 가입을 제한하고, 14~19세 청소년에게는 무한 스크롤과 추천 알고리즘 등 중독 유발 기능을 제한하는 방안을 검토해 왔다.",
+      "다만 사설은 과거 ‘게임 셧다운제’의 실패에서 보듯 이용자의 접근을 일괄적으로 막는 방식은 우회 접속 등의 문제로 실효성이 떨어진다고 지적했다. 이용 제한에 그치지 말고 과몰입을 부추기는 서비스 설계를 개선하는 데 규제의 초점을 맞춰야 한다는 것이다. 즉 ‘청소년이 못 쓰게 하는 규제’보다 ‘청소년이 오래 붙잡히지 않게 만드는 규제’가 더 근본적이어야 한다는 뜻이다.",
+      "따라서 사설은 정부와 국회가 사회적 공론화와 입법 논의를 서둘러 플랫폼의 책임을 명확히 하고 청소년의 일상을 지킬 실효성 있는 제도를 마련해야 한다고 주문했다. 무한 스크롤과 자동 재생은 편의 기능처럼 보이지만, 한 번 켜 두면 멈추기 어렵게 만드는 구조다. 설계를 바꾸는 일은 기업에는 불편이지만, 청소년의 시간과 잠, 집중력을 지키는 더 직접적인 방법이 될 수 있다."
+    ],
+    "mainSentences": [
+      "사설은 플랫폼의 콘텐츠뿐 아니라 서비스를 제공하는 방식에도 사회적 책임을 물었다는 점에서 주목할 만하다고 평가했다.",
+      "이용 제한에 그치지 말고 과몰입을 부추기는 서비스 설계를 개선하는 데 규제의 초점을 맞춰야 한다는 것이다."
+    ],
+    "claims": [
+      "EU의 틱톡 과징금은 플랫폼의 중독적 설계 자체를 문제 삼았다는 점에서 의미가 크다.",
+      "청소년 보호의 핵심은 접근 차단이 아니라 과몰입을 부추기는 서비스 설계를 바꾸는 데 있다.",
+      "정부와 국회는 공론화와 입법을 서둘러 플랫폼의 책임과 실효성 있는 청소년 보호 제도를 마련해야 한다."
+    ],
+    "evidence": [
+      "EU는 디지털서비스법 시행 이후 최대 규모인 19억1,000만 유로 과징금을 틱톡에 부과하고, 중독성 기능 제거와 미성년자 야간 이용 차단을 명령했다.",
+      "EU 조사에서 미성년 틱톡 이용자의 15%가 하루 4시간 이상 이용하는 것으로 나타났다.",
+      "호주는 16세 미만 SNS 계정 가입을 금지했고, 영국·캐나다도 유사 규제를 추진하며, 브라질은 16세 미만 계정을 보호자 계정과 연동하도록 했다.",
+      "과거 게임 셧다운제는 우회 접속 등으로 실효성이 떨어졌다."
+    ],
+    "counterpoints": [
+      "표현의 자유와 개인의 선택권을 침해한다는 반론이 있다. 청소년이 SNS를 통해 정보와 관계를 얻는 긍정적 면도 무시할 수 없다.",
+      "연령 확인을 강화하면 개인정보 수집이 늘거나, 청소년이 부모 계정을 빌려 우회할 수 있다는 지적도 있다.",
+      "플랫폼 기업은 “추천 알고리즘은 이용자 선택을 돕는 기능”이라며 과잉 규제가 서비스 혁신과 경쟁력을 떨어뜨린다고 본다.",
+      "규제만으로는 해결되지 않으므로 미디어 문해력 교육과 부모·학교의 역할이 함께 필요하다는 시각도 있다."
+    ],
+    "issues": [
+      "무한 스크롤과 자동 재생은 ‘편의 기능’일까 ‘중독 설계’일까? 기준을 무엇으로 정해야 할까?",
+      "청소년의 SNS 이용을 줄이는 것이 목표라면, 연령 제한과 설계 규제 중 어느 쪽이 더 효과적일까?",
+      "플랫폼 기업의 사회적 책임은 어디까지이며, 규제는 혁신을 해치지 않으면서 가능한가?",
+      "호주식 가입 금지, EU식 설계 규제, 브라질식 보호자 계정 연동 중 우리에게 맞는 방식은 무엇일까?"
+    ],
+    "keywords": [
+      "틱톡 과징금",
+      "디지털서비스법(DSA)",
+      "중독적 설계",
+      "무한 스크롤",
+      "추천 알고리즘",
+      "청소년 SNS 규제",
+      "게임 셧다운제"
+    ]
+  },
+  "english": [
+    {
+      "id": "en-1",
+      "source": "The Korea Times",
+      "date": "2026-12-19",
+      "time": "12:00 KST",
+      "byline": "By Hyun Jin-hyeok",
+      "title": "'No motorcycle' rule at luxury apartment complex sparks dispute with delivery riders",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261219/no-motorcycle-rule-at-luxury-apartment-complex-sparks-dispute-with-delivery-riders",
+      "summary": "A luxury apartment complex in southern Seoul has banned delivery motorcycles from its underground parking garage since April, forcing riders to walk to each building. Riders say the extra time is unpaid and costs them other orders, while residents cite safety risks. Lawmakers have proposed amendments to protect riders' access and pay.",
+      "paragraphs": [
+        "A rule at a high-end apartment complex in southern Seoul continues to spark a dispute with delivery riders. The complex has banned motorcycles used for food deliveries, so riders must park their vehicles outside the gate and walk through the complex to bring orders to each apartment.",
+        "In April, the complex in Cheongdam-dong, Gangnam District, restricted delivery motorcycle access to its underground parking garage and required workers to deliver food on foot, citing safety concerns. The six-month-long dispute even saw one delivery worker attempt to set himself on fire in protest on Tuesday, resulting in minor injuries.",
+        "The complex has nine buildings and 1,261 households. The walk from the main entrance to the buildings farthest inside takes about five minutes each way — 10 minutes round trip — not counting the time spent riding elevators to the right floor.",
+        "\"You could say you're throwing away an entire day when you pick up a delivery to this apartment,\" a 35-year-old rider, who identified himself by the surname Kim, said after making a delivery. He said a delivery to one of the farthest buildings can take up to 20 minutes, costing him three or four other orders.",
+        "Another rider, Choi Myung-jin, 45, said a neighboring apartment complex pays riders an extra 1,000 won ($0.74) per delivery that requires walking, while this complex offers no such surcharge. \"It's frustrating to be told to walk all the way to someone's doorstep. It's particularly tough in the summer,\" he said.",
+        "Turning down orders bound for the complex is not a viable option for riders. Their pay is tied in part to the proportion of orders they accept, with riders saying they can typically turn down about one in 10. Exceeding that threshold costs them the bonus they earn on top of their base pay, leaving them little choice but to accept the orders.",
+        "The apartment complex's management has issued no official statement, but residents echoed the safety concerns it cited. Huh Jeong-ah, a resident in her late 50s, said the lanes in the underground parking garage are narrow and accidents can easily happen, especially with motorcycles speeding through. She said residents could come up with their own ways to address the issue, but added that accusing all residents of abusive practices was going too far.",
+        "The controversy drew political attention, as Rep. Seo Wang-jin of the Rebuilding Korea Party and 10 other lawmakers on Thursday proposed amendments to the relevant laws. The amendments would prohibit apartment complexes from restricting access for delivery riders and their vehicles without justifiable grounds, require any safety-related restrictions to be kept to a minimum, and provide extra pay for time-consuming deliveries.",
+        "\"It is deeply concerning that apartment complexes selectively restrict access for certain occupational groups on safety grounds while local governments and platform companies stand by,\" said Na Hyun-woo, an aide to Rep. Seo. If the bills pass, he added, delivery workers will be entitled to fair compensation for the additional work caused by those restrictions."
+      ],
+      "translation": [
+        "서울 남부의 한 고급 아파트 단지가 음식 배달 오토바이를 막으면서 배달 노동자들과의 갈등이 계속되고 있다. 이 단지는 배달용 오토바이 출입을 금지해, 배달원들은 단지 밖에 차를 세우고 걸어서 각 가구에 주문을 전해야 한다.",
+        "지난 4월 강남구 청담동의 이 단지는 안전 문제를 이유로 지하주차장에 대한 배달 오토바이 출입을 제한하고, 배달원들이 걸어서 음식을 전하도록 했다. 6개월 넘게 이어진 갈등 속에서 화요일에는 한 배달원이 항의의 뜻으로 분신을 시도해 가벼운 부상을 입기도 했다.",
+        "이 단지는 건물 9개 동, 1,261가구로 이뤄져 있다. 정문에서 가장 안쪽 건물까지는 편도로 약 5분, 왕복 10분가량 걸리며, 엘리베이터를 타고 해당 층까지 가는 시간은 여기에 포함되지 않는다.",
+        "“이 아파트로 배달을 받으면 하루를 통째로 버린다고 해도 과언이 아니에요.” 성이 김씨인 35세 배달원은 배달을 마친 뒤 이렇게 말했다. 그는 가장 안쪽 건물로 가는 배달은 20분까지 걸려 다른 주문 서너 건을 놓치게 된다고 했다.",
+        "또 다른 배달원인 최명진(45)씨는 옆 아파트 단지는 걸어가야 하는 배달 건마다 1,000원(0.74달러)을 더 주지만 이 단지는 그런 추가 요금이 없다고 말했다. 그는 “누군가의 문앞까지 걸어가라는 말을 들으면 답답해요. 여름에는 특히 힘들죠”라고 했다.",
+        "이 단지로 가는 주문을 거절하는 것은 배달원들에게 실행 가능한 선택지가 아니다. 수입의 일부가 주문 수락 비율에 연동돼 있어, 배달원들은 보통 열 건 중 한 건 정도만 거절할 수 있다고 말한다. 이 기준을 넘기면 기본급 위에 따로 받는 보너스를 잃게 돼 사실상 주문을 받을 수밖에 없다.",
+        "아파트 관리 측은 공식 입장을 내놓지 않았지만, 입주민들은 관리 측이 내세운 안전 우려에 공감했다. 50대 후반 입주민 허정아씨는 지하주차장 차로가 좁아 오토바이가 빠르게 지나가면 사고가 나기 쉽고 특히 아이들에게 위험하다고 말했다. 그는 입주민들이 스스로 해법을 마련할 수 있다고 하면서도, 모든 입주민을 권력 남용을 일삼는 사람들로 몰아가는 것은 지나치다고 덧붙였다.",
+        "이 논란은 정치권의 관심도 불러일으켰다. 조국혁신당 서왕진 의원과 의원 10명은 목요일 관련 법률 개정안을 발의했다. 개정안은 정당한 사유 없이 아파트 단지가 배달 노동자와 차량의 출입을 제한하지 못하도록 하고, 안전을 이유로 한 제한은 최소한으로 유지하도록 하며, 시간이 오래 걸리는 배달에는 추가 수당을 지급하도록 하는 내용을 담았다.",
+        "서 의원 보좌관인 나현우씨는 “지방정부와 플랫폼 기업이 지켜보는 가운데 아파트 단지가 안전을 구실로 특정 직업군의 출입만 선택적으로 제한하는 것은 매우 우려스럽다”고 말했다. 그는 법안이 통과되면 출입 제한으로 생긴 추가 노동에 대해 배달 노동자들이 정당한 보상을 받을 권리를 갖게 된다고 덧붙였다."
+      ],
+      "vocab": [
+        {
+          "id": "en-1-v1",
+          "word": "spark",
+          "forms": [
+            "spark"
+          ],
+          "pos": "동사",
+          "meaning": "촉발하다, 불러일으키다",
+          "note": "spark a dispute: 논쟁을 촉발하다",
+          "style": "yellow"
+        },
+        {
+          "id": "en-1-v2",
+          "word": "restrict",
+          "forms": [
+            "restricted"
+          ],
+          "pos": "동사",
+          "meaning": "제한하다, 금지하다",
+          "note": "restriction (명사): 제한, 규제",
+          "style": "mint"
+        },
+        {
+          "id": "en-1-v3",
+          "word": "on foot",
+          "forms": [
+            "on foot"
+          ],
+          "pos": "구 (부사구)",
+          "meaning": "걸어서, 도보로",
+          "note": "by car / by motorcycle와 대비되는 표현",
+          "style": "yellow"
+        },
+        {
+          "id": "en-1-v4",
+          "word": "in protest",
+          "forms": [
+            "in protest"
+          ],
+          "pos": "구 (전치사구)",
+          "meaning": "항의하여, 항의의 뜻으로",
+          "note": "protest (명사·동사): 항의(하다)",
+          "style": "mint"
+        },
+        {
+          "id": "en-1-v5",
+          "word": "surcharge",
+          "forms": [
+            "surcharge"
+          ],
+          "pos": "명사",
+          "meaning": "추가 요금, 할증료",
+          "note": "sur- (추가) + charge (요금)",
+          "style": "yellow"
+        },
+        {
+          "id": "en-1-v6",
+          "word": "viable",
+          "forms": [
+            "viable"
+          ],
+          "pos": "형용사",
+          "meaning": "실행 가능한, 해볼 만한",
+          "note": "a viable option: 실행 가능한 선택지",
+          "style": "mint"
+        },
+        {
+          "id": "en-1-v7",
+          "word": "threshold",
+          "forms": [
+            "threshold"
+          ],
+          "pos": "명사",
+          "meaning": "문턱, 기준치",
+          "note": "exceed a threshold: 기준을 넘다",
+          "style": "yellow"
+        },
+        {
+          "id": "en-1-v8",
+          "word": "resident",
+          "forms": [
+            "resident",
+            "residents"
+          ],
+          "pos": "명사",
+          "meaning": "입주민, 주민",
+          "note": "reside (동사): 거주하다",
+          "style": "mint"
+        },
+        {
+          "id": "en-1-v9",
+          "word": "justifiable",
+          "forms": [
+            "justifiable"
+          ],
+          "pos": "형용사",
+          "meaning": "정당한, 정당화할 수 있는",
+          "note": "justify (동사): 정당화하다",
+          "style": "yellow"
+        },
+        {
+          "id": "en-1-v10",
+          "word": "compensation",
+          "forms": [
+            "compensation"
+          ],
+          "pos": "명사",
+          "meaning": "보상, 보수",
+          "note": "compensate (동사): 보상하다",
+          "style": "mint"
+        }
+      ]
+    },
+    {
+      "id": "en-2",
+      "source": "The Korea Times",
+      "date": "2026-12-19",
+      "time": "12:00 KST",
+      "byline": "By Jhoo Dong-chan",
+      "title": "Seoul museum to display ancient Baekje gilt-bronze cap, shoes",
+      "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261219/seoul-museum-to-display-ancient-baekje-gilt-bronze-cap-shoes",
+      "summary": "The Hanseong Baekje Museum in Seoul will open the special exhibition \"Hanseong, Once Again\" on Tuesday, displaying a gilt-bronze cap and a pair of gilt-bronze shoes found in tombs hundreds of kilometers apart. The exhibit runs through Feb. 21 and marks the reopening of the museum's permanent galleries.",
+      "paragraphs": [
+        "A glittering gilt-bronze cap and an elaborately decorated pair of shoes that once symbolized power and prestige in the ancient Korean kingdom of Baekje (18 B.C.-A.D. 660) will go on display together in Seoul next week. The Hanseong Baekje Museum in southern Seoul will open the special exhibition \"Hanseong, Once Again\" on Tuesday.",
+        "The exhibition, which runs through Feb. 21, brings together two remarkable artifacts unearthed in tombs hundreds of kilometers apart. It also marks the reopening of the museum's permanent galleries.",
+        "The objects were more than ornamental accessories. During the Baekje Kingdom, which ruled parts of the Korean Peninsula, the royal court presented prestigious items such as gilt-bronze headgear and footwear to powerful regional leaders to cultivate political ties. Recipients displayed them during ceremonies or were buried with them, using the objects to demonstrate their status and connection to the ruling elite.",
+        "One centerpiece is a semicircular, cone-shaped gilt-bronze cap unearthed from Tomb No. 86-1 at Ipjeom-ri in Iksan, North Jeolla Province. Its surface features hammered fish-scale and dotted patterns, while a long tubular ornament and a rounded decorative piece rise from the top.",
+        "The other is a pair of gilt-bronze shoes from Jeongchon Tomb in Naju, designated a National Treasure. Discovered in a large burial mound in the Yeongsan River basin, the shoes feature intricate openwork depicting dragons, phoenixes, human-faced birds and animals. Their most distinctive feature is a dragon-head ornament attached to the instep — a design not found on any other Baekje gilt-bronze shoes discovered to date.",
+        "Visitors will also be able to explore similar artifacts excavated elsewhere through digital displays using point-cloud imaging and holographic technology. The technology recreates the objects' original splendor and gives visitors a three-dimensional view of artifacts that cannot be physically displayed alongside the two originals.",
+        "\"The gilt-bronze cap and shoes are valuable artifacts that reveal Baekje's relationships with regional powers as well as the metalworking skills of the period,\" museum Director Kim Ji-yeon said.",
+        "She expressed hope that visitors would gain a new appreciation of Korea's history and cultural heritage by viewing the original artifacts alongside digital displays of prestige objects excavated in other regions. The exhibition occupies a newly created space within the permanent galleries.",
+        "Its title carries a historical twist: treasures once sent from Baekje's capital to regional power centers are returning to Hanseong, the kingdom's early capital in what is now Seoul, nearly 1,500 years later."
+      ],
+      "translation": [
+        "고대 한국의 왕국 백제(기원전 18∼서기 660년)에서 권력과 위세의 상징이었던 반짝이는 금동관과 정교하게 장식된 금동신 한 켤레가 다음 주 서울에서 나란히 전시된다. 서울 남부의 한성백제박물관은 화요일 특별전 ‘한성, 다시’를 연다.",
+        "2월 21일까지 이어지는 이번 전시는 수백 킬로미터 떨어진 무덤에서 각각 발굴된 두 점의 놀라운 유물을 한자리에 모은다. 박물관 상설 전시실의 재개관을 알리는 전시이기도 하다.",
+        "이 유물들은 단순한 장식품이 아니었다. 한반도의 일부를 다스린 백제에서는 왕실이 금동관과 금동신 같은 귀한 물품을 강력한 지역 지배자들에게 하사해 정치적 관계를 쌓았다. 받은 이들은 의례 때 이를 착용하거나 함께 묻혔고, 이를 통해 자신의 지위와 지배층과의 연결을 드러냈다.",
+        "대표 유물 하나는 전북 익산 입점리 86-1호분에서 발굴된 반원뿔 모양의 금동관이다. 표면에는 두드려 만든 물고기 비늘 모양과 점 무늬가 있고, 꼭대기에는 길쭉한 관 장식과 둥근 장식이 솟아 있다.",
+        "또 하나는 국보로 지정된 나주 정촌고분의 금동신 한 켤레다. 영산강 유역의 큰 무덤에서 발견된 이 신에는 용과 봉황, 사람 얼굴을 한 새와 동물을 새긴 정교한 투조 장식이 있다. 가장 두드러진 특징은 발등에 붙은 용 머리 장식으로, 지금까지 발견된 백제 금동신 가운데 유례없는 디자인이다.",
+        "관람객은 포인트클라우드 영상과 홀로그램 기술을 활용한 디지털 전시를 통해 다른 지역에서 발굴된 비슷한 유물도 살펴볼 수 있다. 이 기술은 유물의 원래 모습을 되살리고, 두 원본과 함께 물리적으로 전시할 수 없는 유물을 입체적으로 보여 준다.",
+        "김지연 한성백제박물관장은 “금동관과 금동신은 백제의 대외 관계와 당시의 금속 가공 기술을 보여 주는 귀중한 유물”이라고 말했다.",
+        "그는 관람객들이 원본 유물과 다른 지역에서 발굴된 위세품의 디지털 전시를 함께 보며 한국의 역사와 문화유산을 새롭게 느끼기를 바란다고 밝혔다. 전시는 상설 전시실 안에 새로 마련한 공간에서 이뤄진다.",
+        "전시 제목에는 역사적 의미가 담겨 있다. 한때 백제의 수도에서 지역 권력 중심지로 보내졌던 보물들이 약 1,500년 만에 지금의 서울인 백제의 초기 수도 한성으로 돌아오는 것이다."
+      ],
+      "vocab": [
+        {
+          "id": "en-2-v1",
+          "word": "gilt-bronze",
+          "forms": [
+            "gilt-bronze"
+          ],
+          "pos": "명사·형용사",
+          "meaning": "금동(의), 도금한 청동",
+          "note": "gilt: 금박을 입힌",
+          "style": "yellow"
+        },
+        {
+          "id": "en-2-v2",
+          "word": "unearth",
+          "forms": [
+            "unearthed"
+          ],
+          "pos": "동사",
+          "meaning": "발굴하다, 파내다",
+          "note": "earth(흙) + un-(밖으로)",
+          "style": "mint"
+        },
+        {
+          "id": "en-2-v3",
+          "word": "prestige",
+          "forms": [
+            "prestige"
+          ],
+          "pos": "명사",
+          "meaning": "위신, 명망",
+          "note": "prestigious (형용사): 권위 있는",
+          "style": "yellow"
+        },
+        {
+          "id": "en-2-v4",
+          "word": "ornamental",
+          "forms": [
+            "ornamental"
+          ],
+          "pos": "형용사",
+          "meaning": "장식용의",
+          "note": "ornament (명사): 장식",
+          "style": "mint"
+        },
+        {
+          "id": "en-2-v5",
+          "word": "cultivate",
+          "forms": [
+            "cultivate"
+          ],
+          "pos": "동사",
+          "meaning": "가꾸다, (관계를) 쌓다",
+          "note": "cultivate political ties: 정치적 관계를 쌓다",
+          "style": "yellow"
+        },
+        {
+          "id": "en-2-v6",
+          "word": "intricate",
+          "forms": [
+            "intricate"
+          ],
+          "pos": "형용사",
+          "meaning": "정교한, 복잡한",
+          "note": "intricate patterns: 정교한 무늬",
+          "style": "mint"
+        },
+        {
+          "id": "en-2-v7",
+          "word": "excavate",
+          "forms": [
+            "excavated"
+          ],
+          "pos": "동사",
+          "meaning": "발굴하다",
+          "note": "excavation (명사): 발굴",
+          "style": "yellow"
+        },
+        {
+          "id": "en-2-v8",
+          "word": "holographic",
+          "forms": [
+            "holographic"
+          ],
+          "pos": "형용사",
+          "meaning": "홀로그램의, 입체 영상의",
+          "note": "hologram (명사): 홀로그램",
+          "style": "mint"
+        },
+        {
+          "id": "en-2-v9",
+          "word": "permanent",
+          "forms": [
+            "permanent"
+          ],
+          "pos": "형용사",
+          "meaning": "영구적인, 상설의",
+          "note": "permanent galleries: 상설 전시실",
+          "style": "yellow"
+        },
+        {
+          "id": "en-2-v10",
+          "word": "heritage",
+          "forms": [
+            "heritage"
+          ],
+          "pos": "명사",
+          "meaning": "문화유산, 유산",
+          "note": "cultural heritage: 문화유산",
+          "style": "mint"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "노동시장 고령화로 실업급여 수급자 3명 중 1명이 60세 이상인 것으로 나타났다. 올해 10월 60세 이상 실업급여 수급자는 19만5,277명으로 17년 전의 약 6.7배였고, 전체의 33.4%를 차지했다. 1인당 평균 지급액도 181만원으로 전 연령 평균(179만원)을 웃돌았다.",
+      "source": "연합뉴스",
+      "date": "2026-12-20",
+      "url": "https://www.yna.co.kr/view/AKR20261219052600002"
+    },
+    {
+      "text": "전국 주유소 기름값이 31주 연속 내렸다. 12월 셋째 주 전국 휘발유 평균 판매가격은 리터당 1,833.5원으로 전주보다 18.7원 하락했고, 경유는 15.9원 내린 1,824.2원이었다. 서울 휘발유는 1,871.4원으로 5주 연속 1,800원대를 유지했다.",
+      "source": "연합뉴스",
+      "date": "2026-12-19",
+      "url": "https://www.yna.co.kr/view/MYH20261219005200038"
+    },
+    {
+      "text": "서울 아파트 임대차 시장이 전세에서 월세로 빠르게 옮겨가고 있다. 지난 10월 서울 아파트 평균 월세는 168만1,000원으로 1년 전보다 15.1% 뛰었고, 올해 1~10월 서울 아파트 전월세 거래 중 월세 비중은 53.0%로 5년 평균(42.5%)을 크게 웃돌았다. 비아파트를 포함한 서울 전체 주택의 월세 비중은 70.0%에 달했다.",
+      "source": "매일경제",
+      "date": "2026-12-19",
+      "url": "https://www.mk.co.kr/news/economy/12238348"
+    },
+    {
+      "text": "조희대 대법원장 탄핵소추를 규탄하는 대학가 움직임이 시국선언을 넘어 학생총회로 번지고 있다. 고려대에 이어 중앙대는 21일, 연세대는 22일 0시 학생총회를 열기로 했고, 서울대는 총회 소집 요건의 약 2배에 달하는 유효 서명 976명을 모아 일정을 확정할 예정이다. 이화여대·한양대·성균관대에서도 연서명이 시작됐고, 16개 대학 총학생회 공동포럼은 20일 후속 행동을 논의한다.",
+      "source": "동아일보",
+      "date": "2026-12-19",
+      "url": "https://www.donga.com/news/Politics/article/all/20261219/135230355/2"
+    }
+  ]
+}
